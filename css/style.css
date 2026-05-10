@@ -126,6 +126,25 @@ ul {
     list-style: none;
 }
 
+/* --- Icons (Lucide) --- */
+i[data-lucide] {
+    width: 20px;
+    height: 20px;
+    stroke-width: 2;
+    vertical-align: middle;
+}
+
+.service-icon i[data-lucide] {
+    width: 32px;
+    height: 32px;
+    color: var(--accent);
+    transition: color var(--transition);
+}
+
+.service-card:hover .service-icon i[data-lucide] {
+    color: var(--white);
+}
+
 /* --- Layout Containers --- */
 .container {
     width: 100%;
