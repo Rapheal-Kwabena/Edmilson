@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact Edmilson Graphic & Photography - Get a quote, send a message, or visit our studio in Tema, Ghana.">
+    <title>Contact Us | Edmilson Graphic &amp; Photography</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="a11y-bar" role="toolbar" aria-label="Accessibility controls">
+        <span>Accessibility:</span>
+        <div class="font-size-controls">
+            <button class="font-size-btn" onclick="changeFontSize(-1)" aria-label="Decrease font size">A-</button>
+            <button class="font-size-btn" onclick="changeFontSize(0)" aria-label="Reset font size">A</button>
+            <button class="font-size-btn" onclick="changeFontSize(1)" aria-label="Increase font size">A+</button>
+        </div>
+        <button class="font-size-btn" onclick="toggleContrast()" aria-label="Toggle high contrast">&#9680;
+            Contrast</button>
+    </div>
+
+    <header role="banner">
+        <div class="header-inner">
+            <a href="index.html" class="logo" aria-label="Edmilson Graphic and Photography Home">
+                <img src="media/logo.png" alt="Edmilson Graphic and Photography Logo" class="logo-img">
+            </a>
+            <div class="search-bar" role="search">
+                <input type="search" id="site-search" placeholder="Search products..." aria-label="Search products"
+                    autocomplete="off">
+                <button type="button" onclick="doSiteSearch()" aria-label="Submit search">&#128269;</button>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false"
+                aria-controls="main-nav">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="main-nav" role="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="active" aria-current="page">Contact</a>
+                <a href="cart.html" class="nav-cta">&#128722; Cart (3)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <div class="page-banner" role="banner" aria-label="Contact page">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span aria-hidden="true">&#8250;</span>
+                    <span aria-current="page">Contact Us</span>
+                </nav>
+                <h1>Get In Touch</h1>
+                <p>We'd love to hear about your project — let's create something amazing together</p>
+            </div>
+        </div>
+
+        <section class="section" aria-labelledby="contact-heading">
+            <div class="container">
+                <h2 class="sr-only" id="contact-heading">Contact information and form</h2>
+
+                <div class="grid-2" style="gap:40px;align-items:start;">
+
+                    <!-- Contact Info -->
+                    <div class="contact-info-card" role="region" aria-label="Contact information">
+                        <h3>Contact Information</h3>
+
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">&#128222;</div>
+                            <div>
+                                <h4>Phone / WhatsApp</h4>
+                                <p><a href="tel:+233240000000" style="color:rgba(255,255,255,0.8);">+233 24 000 0000</a>
+                                </p>
+                                <p><a href="tel:+233302000000" style="color:rgba(255,255,255,0.8);">+233 30 200 0000</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">&#128231;</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:info@edmilson.com"
+                                        style="color:rgba(255,255,255,0.8);">info@edmilson.com</a></p>
+                                <p><a href="mailto:orders@edmilson.com"
+                                        style="color:rgba(255,255,255,0.8);">orders@edmilson.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">&#128205;</div>
+                            <div>
+                                <h4>Studio Address</h4>
+                                <p>Community 5, Near Tema Market<br>Tema, Greater Accra, Ghana</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">&#128336;</div>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p>Monday – Friday: 8:00 AM – 6:00 PM<br>Saturday: 9:00 AM – 4:00 PM<br>Sunday: Closed
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Social links on contact page -->
+                        <div style="margin-top:28px;padding-top:24px;border-top:1px solid rgba(255,255,255,0.12);">
+                            <h4
+                                style="color:var(--gold);font-size:0.8rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:14px;font-family:var(--font-body);font-weight:600;">
+                                Follow Us</h4>
+                            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+                                    class="social-btn facebook" style="padding:8px 16px;font-size:0.82rem;"
+                                    aria-label="Facebook">f Facebook</a>
+                                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                                    class="social-btn instagram" style="padding:8px 16px;font-size:0.82rem;"
+                                    aria-label="Instagram">&#128247; Instagram</a>
+                                <a href="https://wa.me/233240000000" target="_blank" rel="noopener noreferrer"
+                                    class="social-btn whatsapp" style="padding:8px 16px;font-size:0.82rem;"
+                                    aria-label="WhatsApp">&#128172; WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div style="background:var(--white);border-radius:var(--border-radius);padding:40px;box-shadow:var(--shadow);"
+                        role="region" aria-label="Contact form">
+                        <h3 style="margin-bottom:24px;">Send Us a Message</h3>
+
+                        <form id="contact-form" novalidate aria-label="Contact form">
+                            <div class="grid-2" style="gap:16px;">
+                                <div class="form-group">
+                                    <label for="first-name">First Name <span aria-hidden="true"
+                                            style="color:var(--accent);">*</span></label>
+                                    <input type="text" id="first-name" name="first-name" class="form-control" required
+                                        aria-required="true" placeholder="John" autocomplete="given-name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="last-name">Last Name <span aria-hidden="true"
+                                            style="color:var(--accent);">*</span></label>
+                                    <input type="text" id="last-name" name="last-name" class="form-control" required
+                                        aria-required="true" placeholder="Doe" autocomplete="family-name">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address <span aria-hidden="true"
+                                        style="color:var(--accent);">*</span></label>
+                                <input type="email" id="email" name="email" class="form-control" required
+                                    aria-required="true" placeholder="john@example.com" autocomplete="email">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="form-control"
+                                    placeholder="+233 24 000 0000" autocomplete="tel">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service">Service Interested In</label>
+                                <select id="service" name="service" class="form-control" aria-label="Select service">
+                                    <option value="">-- Select a Service --</option>
+                                    <option value="tshirts">Custom T-Shirts</option>
+                                    <option value="cards">Business Cards</option>
+                                    <option value="banners">Banners &amp; Signage</option>
+                                    <option value="flyers">Flyers &amp; Brochures</option>
+                                    <option value="photography">Photography</option>
+                                    <option value="gifts">Custom Gifts</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Your Message <span aria-hidden="true"
+                                        style="color:var(--accent);">*</span></label>
+                                <textarea id="message" name="message" class="form-control" required aria-required="true"
+                                    placeholder="Tell us about your project — quantities, sizes, colours, deadline, etc."></textarea>
+                            </div>
+
+                            <div class="form-group" style="display:flex;align-items:center;gap:10px;">
+                                <input type="checkbox" id="newsletter" name="newsletter"
+                                    style="width:18px;height:18px;cursor:pointer;" aria-label="Subscribe to newsletter">
+                                <label for="newsletter"
+                                    style="font-size:0.88rem;color:var(--gray);cursor:pointer;">Subscribe to our
+                                    newsletter for offers and updates</label>
+                            </div>
+
+                            <div id="form-msg" role="alert" aria-live="polite"
+                                style="margin-bottom:16px;font-size:0.9rem;"></div>
+
+                            <button type="button" onclick="submitForm()" class="btn btn-primary"
+                                style="width:100%;justify-content:center;" aria-label="Send your message">
+                                &#128140; Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAP PLACEHOLDER -->
+        <section class="section section-alt" aria-labelledby="map-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="map-heading">Find Our Studio</h2>
+                    <p>Visit us at our studio in Tema, Ghana. Walk-ins welcome during business hours.</p>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+                <div style="border-radius:var(--border-radius);overflow:hidden;box-shadow:var(--shadow);background:var(--primary);height:350px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;"
+                    role="img" aria-label="Map showing Edmilson studio location in Tema, Ghana">
+                    <span style="font-size:4rem;" aria-hidden="true">&#128205;</span>
+                    <p style="color:var(--white);font-weight:600;font-family:var(--font-heading);font-size:1.2rem;">
+                        Community 5, Tema, Ghana</p>
+                    <p style="color:rgba(255,255,255,0.6);font-size:0.88rem;">Near Tema Market • GPS: TM-123-456</p>
+                    <a href="https://maps.google.com/?q=Tema+Community+5+Ghana" target="_blank"
+                        rel="noopener noreferrer" class="btn btn-primary" aria-label="Open location in Google Maps">Open
+                        in Google Maps</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section" aria-labelledby="faq-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="faq-heading">Frequently Asked Questions</h2>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+                <div style="max-width:750px;margin:0 auto;" role="list" aria-label="Frequently asked questions">
+                    <div role="listitem"
+                        style="background:var(--white);border-radius:10px;padding:24px;margin-bottom:14px;box-shadow:var(--shadow);">
+                        <h4 style="margin-bottom:8px;color:var(--primary);">What is the minimum order quantity?</h4>
+                        <p style="color:var(--gray);margin:0;font-size:0.92rem;">For most print products, we accept
+                            orders from just 1 unit. Bulk discounts start at 50 units. Contact us for a custom quote on
+                            large orders.</p>
+                    </div>
+                    <div role="listitem"
+                        style="background:var(--white);border-radius:10px;padding:24px;margin-bottom:14px;box-shadow:var(--shadow);">
+                        <h4 style="margin-bottom:8px;color:var(--primary);">How long does printing take?</h4>
+                        <p style="color:var(--gray);margin:0;font-size:0.92rem;">Standard orders are ready in 24–72
+                            hours once design is approved. Rush orders (same-day or next-day) are available at an
+                            additional fee — contact us to check availability.</p>
+                    </div>
+                    <div role="listitem"
+                        style="background:var(--white);border-radius:10px;padding:24px;margin-bottom:14px;box-shadow:var(--shadow);">
+                        <h4 style="margin-bottom:8px;color:var(--primary);">Do you offer design services?</h4>
+                        <p style="color:var(--gray);margin:0;font-size:0.92rem;">Yes! We offer free basic design review
+                            for all orders. Full custom design services are available from GH₵ 50 depending on
+                            complexity. Our designers will work with you to perfect your vision.</p>
+                    </div>
+                    <div role="listitem"
+                        style="background:var(--white);border-radius:10px;padding:24px;margin-bottom:14px;box-shadow:var(--shadow);">
+                        <h4 style="margin-bottom:8px;color:var(--primary);">Do you deliver nationwide?</h4>
+                        <p style="color:var(--gray);margin:0;font-size:0.92rem;">Yes! We deliver across Ghana via GIG
+                            Logistics and DHL. Delivery within Greater Accra typically takes 1–2 days; upcountry
+                            deliveries take 2–5 business days.</p>
+                    </div>
+                    <div role="listitem"
+                        style="background:var(--white);border-radius:10px;padding:24px;box-shadow:var(--shadow);">
+                        <h4 style="margin-bottom:8px;color:var(--primary);">How do I pay for my order?</h4>
+                        <p style="color:var(--gray);margin:0;font-size:0.92rem;">We accept Mobile Money (MTN MoMo,
+                            AirtelTigo, Vodafone Cash), bank transfer, and major credit/debit cards online. Our site
+                            uses SSL encryption and is PCI DSS compliant for secure payments.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" aria-label="Edmilson Home">
+                        <img src="media/logo.png" alt="Edmilson Graphic and Photography Logo" class="logo-img">
+                    </a>
+                    <p>Ghana's trusted custom print and photography studio since 2012.</p>
+                    <div class="footer-social" aria-label="Social media links">
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook">f</a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram">&#128247;</a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Twitter">&#120143;</a>
+                        <a href="https://wa.me/233240000000" target="_blank" rel="noopener noreferrer"
+                            aria-label="WhatsApp">&#128172;</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+233240000000">&#128222; +233 24 000 0000</a></li>
+                        <li><a href="mailto:info@edmilson.com">&#128231; info@edmilson.com</a></li>
+                        <li><a href="#">&#128205; Community 5, Tema, Ghana</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Edmilson Graphic &amp; Photography. All rights reserved.</p>
+                <div class="footer-badges" aria-label="Security certifications">
+                    <span>&#128274; SSL Secured</span>
+                    <span>&#9989; PCI DSS Compliant</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const nav = document.getElementById('main-nav');
+        hamburger.addEventListener('click', function () {
+            const isOpen = nav.classList.toggle('open');
+            hamburger.classList.toggle('open', isOpen);
+            hamburger.setAttribute('aria-expanded', isOpen);
+        });
+
+        function submitForm() {
+            const firstName = document.getElementById('first-name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+            const msgEl = document.getElementById('form-msg');
+
+            if (!firstName || !email || !message) {
+                msgEl.style.color = 'var(--accent)';
+                msgEl.textContent = '⚠ Please fill in all required fields (Name, Email, Message).';
+                return;
+            }
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                msgEl.style.color = 'var(--accent)';
+                msgEl.textContent = '⚠ Please enter a valid email address.';
+                return;
+            }
+            msgEl.style.color = '#28a745';
+            msgEl.textContent = '✓ Thank you! Your message has been received. We will respond within 24 hours.';
+            document.getElementById('contact-form').reset();
+        }
+
+        function doSiteSearch() {
+            const q = document.getElementById('site-search').value.trim();
+            if (q) alert('Searching for: ' + q);
+        }
+        document.getElementById('site-search').addEventListener('keydown', function (e) { if (e.key === 'Enter') doSiteSearch(); });
+        let baseFontSize = 16;
+        function changeFontSize(dir) {
+            if (dir === 0) { baseFontSize = 16; } else { baseFontSize = Math.max(12, Math.min(22, baseFontSize + dir * 2)); }
+            document.documentElement.style.fontSize = baseFontSize + 'px';
+        }
+        function toggleContrast() { document.body.classList.toggle('high-contrast'); }
+    </script>
+</body>
+
+</html>

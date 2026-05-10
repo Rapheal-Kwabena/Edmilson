@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Edmilson Graphic & Photography Portfolio - View our best work in custom printing, branding, and professional photography.">
+    <title>Portfolio | Edmilson Graphic &amp; Photography</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="a11y-bar" role="toolbar" aria-label="Accessibility controls">
+        <span>Accessibility:</span>
+        <div class="font-size-controls">
+            <button class="font-size-btn" onclick="changeFontSize(-1)" aria-label="Decrease font size">A-</button>
+            <button class="font-size-btn" onclick="changeFontSize(0)" aria-label="Reset font size">A</button>
+            <button class="font-size-btn" onclick="changeFontSize(1)" aria-label="Increase font size">A+</button>
+        </div>
+        <button class="font-size-btn" onclick="toggleContrast()" aria-label="Toggle high contrast">&#9680;
+            Contrast</button>
+    </div>
+
+    <header role="banner">
+        <div class="header-inner">
+            <a href="index.html" class="logo" aria-label="Edmilson Graphic and Photography Home">
+                <img src="media/logo.png" alt="Edmilson Graphic and Photography Logo" class="logo-img">
+            </a>
+            <div class="search-bar" role="search">
+                <input type="search" id="site-search" placeholder="Search products..." aria-label="Search products"
+                    autocomplete="off">
+                <button type="button" onclick="doSiteSearch()" aria-label="Submit search">&#128269;</button>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false"
+                aria-controls="main-nav">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="main-nav" role="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="portfolio.html" class="active" aria-current="page">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="cart.html" class="nav-cta">&#128722; Cart (3)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <div class="page-banner" role="banner" aria-label="Portfolio page">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span aria-hidden="true">&#8250;</span>
+                    <span aria-current="page">Portfolio</span>
+                </nav>
+                <h1>Our Portfolio</h1>
+                <p>A showcase of our finest work — from bold brand identities to stunning photographs</p>
+            </div>
+        </div>
+
+        <section class="section" aria-labelledby="portfolio-heading">
+            <div class="container">
+                <h2 class="sr-only" id="portfolio-heading">Portfolio Gallery</h2>
+
+                <!-- On-page search -->
+                <div class="page-search-bar" role="search" aria-label="Search portfolio">
+                    <span aria-hidden="true">&#128269;</span>
+                    <input type="text" id="pageSearch" placeholder="Search portfolio items..."
+                        aria-label="Search portfolio" oninput="highlightText(this.value,'gallery-container')">
+                    <button
+                        onclick="highlightText(document.getElementById('pageSearch').value,'gallery-container')">Find</button>
+                </div>
+
+                <!-- Filter tabs -->
+                <div class="filter-tabs" role="tablist" aria-label="Filter portfolio by type">
+                    <button class="filter-btn active" role="tab" aria-selected="true"
+                        onclick="filterGallery('all',this)">All Work</button>
+                    <button class="filter-btn" role="tab" aria-selected="false"
+                        onclick="filterGallery('printing',this)">Printing</button>
+                    <button class="filter-btn" role="tab" aria-selected="false"
+                        onclick="filterGallery('branding',this)">Branding</button>
+                    <button class="filter-btn" role="tab" aria-selected="false"
+                        onclick="filterGallery('photography',this)">Photography</button>
+                    <button class="filter-btn" role="tab" aria-selected="false"
+                        onclick="filterGallery('events',this)">Events</button>
+                </div>
+
+                <div class="gallery-grid" id="gallery-container" role="list" aria-label="Portfolio gallery">
+
+                    <div class="gallery-item" data-category="printing" role="listitem" tabindex="0"
+                        aria-label="Corporate T-shirt branding project">
+                        <div class="gallery-placeholder" aria-hidden="true">&#128248;</div>
+                        <div class="gallery-overlay">
+                            <h4>Corporate T-Shirt Branding</h4>
+                            <p>300 units for Ghana Youth Summit 2024</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="photography" role="listitem" tabindex="0"
+                        aria-label="Product photography project">
+                        <div class="gallery-placeholder" aria-hidden="true">&#128444;</div>
+                        <div class="gallery-overlay">
+                            <h4>Product Photography</h4>
+                            <p>E-commerce catalogue for a local fashion brand</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="branding" role="listitem" tabindex="0"
+                        aria-label="Business card design project">
+                        <div class="gallery-placeholder" aria-hidden="true">&#128198;</div>
+                        <div class="gallery-overlay">
+                            <h4>Premium Business Cards</h4>
+                            <p>Gloss UV cards for Accra law firm</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="events" role="listitem" tabindex="0"
+                        aria-label="Event backdrop project">
+                        <div class="gallery-placeholder" aria-hidden="true">&#127987;</div>
+                        <div class="gallery-overlay">
+                            <h4>Event Backdrop</h4>
+                            <p>3x2m branded backdrop for product launch</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="photography" role="listitem" tabindex="0"
+                        aria-label="Portrait photography session">
+                        <div class="gallery-placeholder" aria-hidden="true">&#127775;</div>
+                        <div class="gallery-overlay">
+                            <h4>Executive Portraits</h4>
+                            <p>Corporate headshots for C-suite executives</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="printing" role="listitem" tabindex="0"
+                        aria-label="Custom mug printing project">
+                        <div class="gallery-placeholder" aria-hidden="true">&#9749;</div>
+                        <div class="gallery-overlay">
+                            <h4>Custom Branded Mugs</h4>
+                            <p>500-unit corporate gift order</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="branding" role="listitem" tabindex="0"
+                        aria-label="Brochure design project">
+                        <div class="gallery-placeholder" aria-hidden="true">&#128209;</div>
+                        <div class="gallery-overlay">
+                            <h4>Tri-Fold Brochure</h4>
+                            <p>Marketing materials for real estate firm</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="events" role="listitem" tabindex="0"
+                        aria-label="Event photography project">
+                        <div class="gallery-placeholder" aria-hidden="true">&#127882;</div>
+                        <div class="gallery-overlay">
+                            <h4>Event Photography</h4>
+                            <p>Full-day coverage for corporate gala dinner</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="printing" role="listitem" tabindex="0"
+                        aria-label="Tote bag printing project">
+                        <div class="gallery-placeholder" aria-hidden="true">&#128717;</div>
+                        <div class="gallery-overlay">
+                            <h4>Eco Tote Bags</h4>
+                            <p>200 branded bags for NGO awareness campaign</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- VIDEO SHOWCASE -->
+        <section class="section section-alt" aria-labelledby="video-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="video-heading">Behind the Scenes</h2>
+                    <p>Watch how we bring your ideas to life in our state-of-the-art print studio.</p>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+
+                <div style="max-width:700px;margin:0 auto;border-radius:12px;overflow:hidden;box-shadow:var(--shadow);">
+                    <!-- Embedded video: multimedia format 2 -->
+                    <video controls width="100%" poster="" aria-label="Behind the scenes studio tour video"
+                        style="display:block;background:#1a1a2e;">
+                        <source src="media/studio-tour.mp4" type="video/mp4">
+                        <track kind="captions" src="media/captions.vtt" srclang="en" label="English captions" default>
+                        <p>Your browser does not support HTML5 video. <a href="media/studio-tour.mp4">Download the
+                                video</a>.</p>
+                    </video>
+                </div>
+
+                <div style="text-align:center;margin-top:24px;">
+                    <p style="color:var(--gray);">Watch our team in action — from design to delivery.</p>
+                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary"
+                        style="margin-top:12px;" aria-label="Watch more videos on our YouTube channel">
+                        &#9654; Watch More on YouTube
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLIENT LOGOS -->
+        <section class="section" aria-labelledby="clients-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="clients-heading">Trusted by Great Brands</h2>
+                    <p>We've proudly served hundreds of businesses across Ghana and beyond.</p>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+                <div style="display:flex;gap:24px;flex-wrap:wrap;justify-content:center;align-items:center;" role="list"
+                    aria-label="Client brands">
+                    <div role="listitem"
+                        style="background:var(--white);border-radius:10px;padding:20px 32px;box-shadow:var(--shadow);font-weight:700;color:var(--primary);font-family:var(--font-heading);font-size:1rem;">
+                        Ghana Ports</div>
+                    <div role="listitem"
+                        style="background:var(--white);border-radius:10px;padding:20px 32px;box-shadow:var(--shadow);font-weight:700;color:var(--primary);font-family:var(--font-heading);font-size:1rem;">
+                        African Threads</div>
+                    <div role="listitem"
+                        style="background:var(--white);border-radius:10px;padding:20px 32px;box-shadow:var(--shadow);font-weight:700;color:var(--primary);font-family:var(--font-heading);font-size:1rem;">
+                        GhanaYouth Summit</div>
+                    <div role="listitem"
+                        style="background:var(--white);border-radius:10px;padding:20px 32px;box-shadow:var(--shadow);font-weight:700;color:var(--primary);font-family:var(--font-heading);font-size:1rem;">
+                        Tema FC</div>
+                    <div role="listitem"
+                        style="background:var(--white);border-radius:10px;padding:20px 32px;box-shadow:var(--shadow);font-weight:700;color:var(--primary);font-family:var(--font-heading);font-size:1rem;">
+                        EcoGhana NGO</div>
+                    <div role="listitem"
+                        style="background:var(--white);border-radius:10px;padding:20px 32px;box-shadow:var(--shadow);font-weight:700;color:var(--primary);font-family:var(--font-heading);font-size:1rem;">
+                        Tema Law Group</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" aria-label="Edmilson Home">
+                        <img src="media/logo.png" alt="Edmilson Graphic and Photography Logo" class="logo-img">
+                    </a>
+                    <p>Ghana's trusted custom print and photography studio since 2012.</p>
+                    <div class="footer-social" aria-label="Social media links">
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook">f</a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram">&#128247;</a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Twitter">&#120143;</a>
+                        <a href="https://wa.me/233240000000" target="_blank" rel="noopener noreferrer"
+                            aria-label="WhatsApp">&#128172;</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+233240000000">&#128222; +233 24 000 0000</a></li>
+                        <li><a href="mailto:info@edmilson.com">&#128231; info@edmilson.com</a></li>
+                        <li><a href="#">&#128205; Community 5, Tema, Ghana</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Edmilson Graphic &amp; Photography. All rights reserved.</p>
+                <div class="footer-badges" aria-label="Security certifications">
+                    <span>&#128274; SSL Secured</span>
+                    <span>&#9989; PCI DSS Compliant</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const nav = document.getElementById('main-nav');
+        hamburger.addEventListener('click', function () {
+            const isOpen = nav.classList.toggle('open');
+            hamburger.classList.toggle('open', isOpen);
+            hamburger.setAttribute('aria-expanded', isOpen);
+        });
+
+        function filterGallery(category, btn) {
+            document.querySelectorAll('.filter-btn').forEach(b => {
+                b.classList.remove('active');
+                b.setAttribute('aria-selected', 'false');
+            });
+            btn.classList.add('active');
+            btn.setAttribute('aria-selected', 'true');
+            document.querySelectorAll('#gallery-container .gallery-item').forEach(item => {
+                item.style.display = (category === 'all' || item.dataset.category === category) ? '' : 'none';
+            });
+        }
+
+        function highlightText(term, containerId) {
+            const container = document.getElementById(containerId);
+            if (!container) return;
+            container.querySelectorAll('h4, p').forEach(node => {
+                let html = node.getAttribute('data-original') || node.innerHTML;
+                node.setAttribute('data-original', html);
+                if (!term.trim()) { node.innerHTML = html; return; }
+                const regex = new RegExp('(' + term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+                node.innerHTML = html.replace(regex, '<mark class="search-highlight">$1</mark>');
+            });
+        }
+
+        function doSiteSearch() {
+            const q = document.getElementById('site-search').value.trim();
+            if (q) alert('Searching for: ' + q);
+        }
+        document.getElementById('site-search').addEventListener('keydown', function (e) { if (e.key === 'Enter') doSiteSearch(); });
+
+        let baseFontSize = 16;
+        function changeFontSize(dir) {
+            if (dir === 0) { baseFontSize = 16; } else { baseFontSize = Math.max(12, Math.min(22, baseFontSize + dir * 2)); }
+            document.documentElement.style.fontSize = baseFontSize + 'px';
+        }
+        function toggleContrast() { document.body.classList.toggle('high-contrast'); }
+    </script>
+</body>
+
+</html>

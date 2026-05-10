@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Edmilson Graphic & Photography - Premium custom printing for T-shirts, business cards, banners, and professional photography services.">
+    <title>Edmilson Graphic &amp; Photography | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Accessibility Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Accessibility Bar -->
+    <div class="a11y-bar" role="toolbar" aria-label="Accessibility controls">
+        <span>Accessibility:</span>
+        <div class="font-size-controls" aria-label="Font size controls">
+            <button class="font-size-btn" onclick="changeFontSize(-1)" aria-label="Decrease font size"
+                title="Decrease font size">A-</button>
+            <button class="font-size-btn" onclick="changeFontSize(0)" aria-label="Reset font size"
+                title="Reset font size">A</button>
+            <button class="font-size-btn" onclick="changeFontSize(1)" aria-label="Increase font size"
+                title="Increase font size">A+</button>
+        </div>
+        <button class="font-size-btn" onclick="toggleContrast()" aria-label="Toggle high contrast mode"
+            title="Toggle high contrast">&#9680; Contrast</button>
+    </div>
+
+    <!-- Header -->
+    <header role="banner">
+        <div class="header-inner">
+            <a href="index.html" class="logo" aria-label="Edmilson Graphic and Photography Home">
+                <img src="media/logo.png" alt="Edmilson Graphic and Photography Logo" class="logo-img">
+            </a>
+
+            <div class="search-bar" role="search">
+                <input type="search" id="site-search" placeholder="Search products..." aria-label="Search products"
+                    autocomplete="off">
+                <button type="button" onclick="doSiteSearch()" aria-label="Submit search">&#128269;</button>
+            </div>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false"
+                aria-controls="main-nav">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="main-nav" role="navigation" aria-label="Main navigation">
+                <a href="index.html" class="active" aria-current="page">Home</a>
+                <a href="products.html">Products</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="cart.html" class="nav-cta">&#128722; Cart (3)</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- HERO SECTION with Background Video -->
+        <section class="hero" aria-label="Welcome banner">
+            <!-- Background video: autoplay, muted, loop (accessibility: no audio, pauses on reduced motion) -->
+            <video class="hero-video" autoplay muted loop playsinline aria-hidden="true" preload="auto">
+                <source src="media/hero-bg.mp4" type="video/mp4">
+                <!-- Fallback: video not supported -->
+            </video>
+            <div class="hero-overlay" aria-hidden="true"></div>
+
+            <div class="hero-content">
+                <div class="hero-badge" aria-label="Promotion">&#10024; Ghana's #1 Custom Print Studio</div>
+                <h1>Print Your <span>Vision</span>,<br>Frame Your <span>Moments</span></h1>
+                <p>Premium custom T-shirts, business cards, banners, and professional photography — crafted with
+                    passion, delivered with excellence.</p>
+                <div class="hero-buttons">
+                    <a href="products.html" class="btn btn-primary">&#128065; Browse Products</a>
+                    <a href="portfolio.html" class="btn btn-outline">&#127775; View Portfolio</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section class="section" aria-labelledby="services-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="services-heading">What We Do</h2>
+                    <p>From design to delivery, we bring your ideas to life with professional quality printing and
+                        photography services.</p>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+
+                <div class="grid-3" role="list">
+                    <article class="service-card" role="listitem">
+                        <div class="service-icon" aria-hidden="true">&#128248;</div>
+                        <h3>Custom T-Shirts</h3>
+                        <p>High-quality screen printing and DTG printing for individuals, teams, events, and corporate
+                            orders. Any design, any quantity.</p>
+                        <a href="products.html#tshirts" class="btn btn-dark" aria-label="Order custom T-shirts">Order
+                            Now</a>
+                    </article>
+
+                    <article class="service-card" role="listitem">
+                        <div class="service-icon" aria-hidden="true">&#128198;</div>
+                        <h3>Business Cards</h3>
+                        <p>Professional business cards in matte, gloss, or textured finishes. Make a lasting first
+                            impression that stands out.</p>
+                        <a href="products.html#cards" class="btn btn-dark" aria-label="Order business cards">Order
+                            Now</a>
+                    </article>
+
+                    <article class="service-card" role="listitem">
+                        <div class="service-icon" aria-hidden="true">&#128444;</div>
+                        <h3>Photography</h3>
+                        <p>Studio and outdoor photography for portraits, products, events, and corporate branding.
+                            Stunning images guaranteed.</p>
+                        <a href="products.html#photography" class="btn btn-dark"
+                            aria-label="Book photography session">Book Session</a>
+                    </article>
+
+                    <article class="service-card" role="listitem">
+                        <div class="service-icon" aria-hidden="true">&#127987;</div>
+                        <h3>Banners &amp; Signage</h3>
+                        <p>Large-format printing for rollup banners, billboards, event backdrops, and outdoor signage.
+                            Vivid and durable.</p>
+                        <a href="products.html#banners" class="btn btn-dark"
+                            aria-label="Order banners and signage">Order Now</a>
+                    </article>
+
+                    <article class="service-card" role="listitem">
+                        <div class="service-icon" aria-hidden="true">&#128203;</div>
+                        <h3>Flyers &amp; Brochures</h3>
+                        <p>Full-colour flyers, tri-fold brochures, catalogues, and marketing materials for any campaign
+                            or event.</p>
+                        <a href="products.html#flyers" class="btn btn-dark"
+                            aria-label="Order flyers and brochures">Order Now</a>
+                    </article>
+
+                    <article class="service-card" role="listitem">
+                        <div class="service-icon" aria-hidden="true">&#127873;</div>
+                        <h3>Custom Gifts</h3>
+                        <p>Personalised mugs, phone cases, tote bags, caps, and more — perfect gifts for every occasion
+                            and corporate giveaway.</p>
+                        <a href="products.html#gifts" class="btn btn-dark" aria-label="Order custom gifts">Order Now</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS STRIP -->
+        <div class="stats-strip" role="region" aria-label="Business statistics">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>5,000+</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>12+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50,000+</h3>
+                        <p>Orders Completed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>98%</h3>
+                        <p>Satisfaction Rate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FEATURED PRODUCTS -->
+        <section class="section section-alt" aria-labelledby="featured-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="featured-heading">Featured Products</h2>
+                    <p>Our most popular printing products, loved by hundreds of businesses across Ghana and beyond.</p>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+
+                <!-- On-page text search -->
+                <div class="page-search-bar" role="search" aria-label="Search this page">
+                    <span aria-hidden="true">&#128269;</span>
+                    <input type="text" id="pageSearch" placeholder="Search products on this page..."
+                        aria-label="Search products on this page" oninput="highlightText(this.value)">
+                    <button onclick="highlightText(document.getElementById('pageSearch').value)"
+                        aria-label="Search">Find</button>
+                </div>
+
+                <div class="grid-4" id="products-container" role="list">
+                    <article class="card" role="listitem">
+                        <div class="badge">Best Seller</div>
+                        <div class="card-img" aria-label="Custom T-shirt product image" role="img">&#128248;</div>
+                        <div class="card-body">
+                            <h3>Premium Custom T-Shirt</h3>
+                            <p>100% cotton, full-colour DTG print. Minimum 1 unit.</p>
+                            <div class="card-price">
+                                <div>
+                                    <span class="price">GH₵ 45.00</span>
+                                    <span class="price-old">GH₵ 60.00</span>
+                                </div>
+                                <a href="cart.html" class="btn btn-primary" style="padding:9px 16px;font-size:0.82rem;"
+                                    aria-label="Add custom T-shirt to cart">Add to Cart</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card" role="listitem">
+                        <div class="badge badge-gold">New</div>
+                        <div class="card-img" aria-label="Business card product image" role="img">&#128198;</div>
+                        <div class="card-body">
+                            <h3>Matte Business Cards</h3>
+                            <p>Premium matte lamination, 350gsm. Pack of 100.</p>
+                            <div class="card-price">
+                                <div>
+                                    <span class="price">GH₵ 80.00</span>
+                                </div>
+                                <a href="cart.html" class="btn btn-primary" style="padding:9px 16px;font-size:0.82rem;"
+                                    aria-label="Add matte business cards to cart">Add to Cart</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card" role="listitem">
+                        <div class="card-img" aria-label="Roll-up banner product image" role="img">&#127987;</div>
+                        <div class="card-body">
+                            <h3>Roll-Up Banner 85x200cm</h3>
+                            <p>Full HD print on premium vinyl with stand included.</p>
+                            <div class="card-price">
+                                <div>
+                                    <span class="price">GH₵ 220.00</span>
+                                    <span class="price-old">GH₵ 280.00</span>
+                                </div>
+                                <a href="cart.html" class="btn btn-primary" style="padding:9px 16px;font-size:0.82rem;"
+                                    aria-label="Add roll-up banner to cart">Add to Cart</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card" role="listitem">
+                        <div class="badge">Popular</div>
+                        <div class="card-img" aria-label="Photo portrait product image" role="img">&#128444;</div>
+                        <div class="card-body">
+                            <h3>Portrait Photo Session</h3>
+                            <p>1-hour studio session, 20 edited digital images.</p>
+                            <div class="card-price">
+                                <div>
+                                    <span class="price">GH₵ 350.00</span>
+                                </div>
+                                <a href="cart.html" class="btn btn-primary" style="padding:9px 16px;font-size:0.82rem;"
+                                    aria-label="Book portrait photo session">Book Now</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div style="text-align:center; margin-top:40px;">
+                    <a href="products.html" class="btn btn-dark">View All Products &#8594;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="section" aria-labelledby="testimonials-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="testimonials-heading">What Clients Say</h2>
+                    <p>Real reviews from real customers who trust Edmilson Graphic &amp; Photography.</p>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+
+                <div class="grid-3" role="list" aria-label="Customer testimonials">
+                    <article class="testimonial-card" role="listitem">
+                        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class="testimonial-text">The quality of our branded T-shirts was absolutely outstanding.
+                            Edmilson delivered 200 pieces ahead of schedule for our company event. Highly recommended!
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" aria-hidden="true">AK</div>
+                            <div class="author-info">
+                                <strong>Ama Koranteng</strong>
+                                <span>CEO, Koranteng Enterprises</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card" role="listitem">
+                        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class="testimonial-text">My business cards look incredibly professional. The matte finish and
+                            sharp print quality blew me away. I've gotten so many compliments from clients!</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" aria-hidden="true">KA</div>
+                            <div class="author-info">
+                                <strong>Kwame Asante</strong>
+                                <span>Entrepreneur</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card" role="listitem">
+                        <div class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+                        <p class="testimonial-text">The photography session was amazing. The team made me feel
+                            comfortable and the final images are stunning. I'll definitely be coming back for my product
+                            shots!</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" aria-hidden="true">EA</div>
+                            <div class="author-info">
+                                <strong>Efua Acheampong</strong>
+                                <span>Fashion Designer</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOCIAL MEDIA SECTION -->
+        <section class="social-section" aria-labelledby="social-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="social-heading">Follow &amp; Connect</h2>
+                    <p>Stay updated with our latest work, offers, and inspiration on social media.</p>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+
+                <!-- Social media buttons -->
+                <div class="social-buttons" role="list" aria-label="Social media links">
+                    <a href="https://facebook.com" class="social-btn facebook" target="_blank" rel="noopener noreferrer"
+                        role="listitem" aria-label="Follow us on Facebook">
+                        <span aria-hidden="true">f</span> Facebook
+                    </a>
+                    <a href="https://instagram.com" class="social-btn instagram" target="_blank"
+                        rel="noopener noreferrer" role="listitem" aria-label="Follow us on Instagram">
+                        <span aria-hidden="true">&#128247;</span> Instagram
+                    </a>
+                    <a href="https://twitter.com" class="social-btn twitter" target="_blank" rel="noopener noreferrer"
+                        role="listitem" aria-label="Follow us on Twitter">
+                        <span aria-hidden="true">&#120143;</span> Twitter / X
+                    </a>
+                    <a href="https://youtube.com" class="social-btn youtube" target="_blank" rel="noopener noreferrer"
+                        role="listitem" aria-label="Subscribe on YouTube">
+                        <span aria-hidden="true">&#9654;</span> YouTube
+                    </a>
+                    <a href="https://wa.me/233240000000" class="social-btn whatsapp" target="_blank"
+                        rel="noopener noreferrer" role="listitem" aria-label="Chat with us on WhatsApp">
+                        <span aria-hidden="true">&#128172;</span> WhatsApp
+                    </a>
+                    <a href="https://linkedin.com" class="social-btn linkedin" target="_blank" rel="noopener noreferrer"
+                        role="listitem" aria-label="Connect on LinkedIn">
+                        <span aria-hidden="true">in</span> LinkedIn
+                    </a>
+                </div>
+
+                <!-- Social Media Newsfeed (Instagram mockup) -->
+                <div class="grid-2" style="max-width:900px;margin:0 auto;">
+                    <div class="social-feed" role="region" aria-label="Instagram newsfeed">
+                        <div class="feed-header">
+                            <div class="feed-logo" aria-hidden="true">&#128247;</div>
+                            <div>
+                                <span>@edmilson_prints</span>
+                                <small>Instagram Feed</small>
+                            </div>
+                        </div>
+                        <div class="feed-post">
+                            <p>&#128248; Just finished a batch of 300 custom hoodies for @GhanaYouthSummit 2024! The
+                                print quality is fire &#128293; Check out our portfolio for more. #CustomPrint
+                                #GhanaPrinting</p>
+                            <div class="feed-post-meta">
+                                <span>&#10084; 142 likes</span>
+                                <span>&#128172; 28 comments</span>
+                                <span>2 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="feed-post">
+                            <p>&#127775; New in! Gloss UV business cards are now available. Perfect for real estate,
+                                hospitality, and luxury brands. DM us to order! &#128198; #BusinessCards #Accra</p>
+                            <div class="feed-post-meta">
+                                <span>&#10084; 89 likes</span>
+                                <span>&#128172; 14 comments</span>
+                                <span>1 day ago</span>
+                            </div>
+                        </div>
+                        <div class="feed-post">
+                            <p>Behind the scenes from yesterday's corporate headshot session &#128444;&#65039; Our
+                                studio is fully equipped for professional photography. Book via the link in bio!</p>
+                            <div class="feed-post-meta">
+                                <span>&#10084; 210 likes</span>
+                                <span>&#128172; 36 comments</span>
+                                <span>3 days ago</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-feed" role="region" aria-label="Facebook newsfeed">
+                        <div class="feed-header">
+                            <div class="feed-logo" style="background:#1877F2;" aria-hidden="true">f</div>
+                            <div>
+                                <span>Edmilson Graphic &amp; Photography</span>
+                                <small>Facebook Page</small>
+                            </div>
+                        </div>
+                        <div class="feed-post">
+                            <p>&#127881; FLASH SALE! Get 20% off all T-shirt orders above 50 units this week only. Use
+                                code EDMILSON20 at checkout. Valid till Sunday! &#128073; Order now at the link below.
+                            </p>
+                            <div class="feed-post-meta">
+                                <span>&#128077; 88 likes</span>
+                                <span>&#128172; 22 comments</span>
+                                <span>5 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="feed-post">
+                            <p>Client spotlight! &#127775; @AfricanThreadsGH just received their branded packaging and
+                                they love it! We handle everything from design to delivery. Tag us in your unboxing
+                                videos!</p>
+                            <div class="feed-post-meta">
+                                <span>&#128077; 156 likes</span>
+                                <span>&#128172; 41 comments</span>
+                                <span>2 days ago</span>
+                            </div>
+                        </div>
+                        <div class="feed-post">
+                            <p>&#128197; Reminder: Our walk-in studio is open Monday–Saturday, 8AM–6PM. No appointment
+                                needed for standard print orders. Visit us at Tema Community 5!</p>
+                            <div class="feed-post-meta">
+                                <span>&#128077; 47 likes</span>
+                                <span>&#128172; 9 comments</span>
+                                <span>4 days ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" aria-label="Edmilson Graphic and Photography">
+                        <img src="media/logo.png" alt="Edmilson Graphic and Photography Logo" class="logo-img">
+                    </a>
+                    <p>Ghana's trusted custom print and photography studio. Quality prints, stunning photography, and
+                        exceptional service since 2012.</p>
+                    <div class="footer-social" aria-label="Social media links">
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook">f</a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram">&#128247;</a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Twitter">&#120143;</a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="YouTube">&#9654;</a>
+                        <a href="https://wa.me/233240000000" target="_blank" rel="noopener noreferrer"
+                            aria-label="WhatsApp">&#128172;</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="products.html#tshirts">Custom T-Shirts</a></li>
+                        <li><a href="products.html#cards">Business Cards</a></li>
+                        <li><a href="products.html#banners">Banners &amp; Signage</a></li>
+                        <li><a href="products.html#flyers">Flyers &amp; Brochures</a></li>
+                        <li><a href="products.html#photography">Photography</a></li>
+                        <li><a href="products.html#gifts">Custom Gifts</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="about.html#team">Our Team</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+233240000000">&#128222; +233 24 000 0000</a></li>
+                        <li><a href="mailto:info@edmilson.com">&#128231; info@edmilson.com</a></li>
+                        <li><a href="#">&#128205; Community 5, Tema, Ghana</a></li>
+                        <li><a href="#">&#128336; Mon–Sat: 8AM – 6PM</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Edmilson Graphic &amp; Photography. All rights reserved.</p>
+                <div class="footer-badges" aria-label="Security certifications">
+                    <span>&#128274; SSL Secured</span>
+                    <span>&#9989; PCI DSS Compliant</span>
+                    <span>&#127759; Secure Payments</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ---- Hamburger toggle ----
+        const hamburger = document.getElementById('hamburger');
+        const nav = document.getElementById('main-nav');
+        hamburger.addEventListener('click', function () {
+            const isOpen = nav.classList.toggle('open');
+            hamburger.classList.toggle('open', isOpen);
+            hamburger.setAttribute('aria-expanded', isOpen);
+        });
+
+        // ---- On-page text highlight search ----
+        function highlightText(term) {
+            const container = document.getElementById('products-container');
+            if (!container) return;
+            const nodes = container.querySelectorAll('h3, p');
+            nodes.forEach(node => {
+                let html = node.getAttribute('data-original') || node.innerHTML;
+                node.setAttribute('data-original', html);
+                if (!term.trim()) { node.innerHTML = html; return; }
+                const regex = new RegExp('(' + term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+                node.innerHTML = html.replace(regex, '<mark class="search-highlight">$1</mark>');
+            });
+        }
+
+        // ---- Site-wide search ----
+        function doSiteSearch() {
+            const q = document.getElementById('site-search').value.trim();
+            if (q) alert('Searching for: ' + q + '\n(In a live site, this would redirect to search results)');
+        }
+        document.getElementById('site-search').addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') doSiteSearch();
+        });
+
+        // ---- Font size accessibility ----
+        let baseFontSize = 16;
+        function changeFontSize(dir) {
+            if (dir === 0) { baseFontSize = 16; }
+            else { baseFontSize = Math.max(12, Math.min(22, baseFontSize + dir * 2)); }
+            document.documentElement.style.fontSize = baseFontSize + 'px';
+        }
+
+        // ---- High contrast toggle ----
+        function toggleContrast() {
+            document.body.classList.toggle('high-contrast');
+        }
+    </script>
+</body>
+
+</html>

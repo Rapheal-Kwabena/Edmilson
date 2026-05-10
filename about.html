@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Learn about Edmilson Graphic & Photography - our story, mission, team, and commitment to quality printing and photography in Ghana.">
+    <title>About Us | Edmilson Graphic &amp; Photography</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="a11y-bar" role="toolbar" aria-label="Accessibility controls">
+        <span>Accessibility:</span>
+        <div class="font-size-controls">
+            <button class="font-size-btn" onclick="changeFontSize(-1)" aria-label="Decrease font size">A-</button>
+            <button class="font-size-btn" onclick="changeFontSize(0)" aria-label="Reset font size">A</button>
+            <button class="font-size-btn" onclick="changeFontSize(1)" aria-label="Increase font size">A+</button>
+        </div>
+        <button class="font-size-btn" onclick="toggleContrast()" aria-label="Toggle high contrast">&#9680;
+            Contrast</button>
+    </div>
+
+    <header role="banner">
+        <div class="header-inner">
+            <a href="index.html" class="logo" aria-label="Edmilson Graphic and Photography Home">
+                <img src="media/logo.png" alt="Edmilson Graphic and Photography Logo" class="logo-img">
+            </a>
+            <div class="search-bar" role="search">
+                <input type="search" id="site-search" placeholder="Search products..." aria-label="Search products"
+                    autocomplete="off">
+                <button type="button" onclick="doSiteSearch()" aria-label="Submit search">&#128269;</button>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false"
+                aria-controls="main-nav">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="main-nav" role="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html" class="active" aria-current="page">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="cart.html" class="nav-cta">&#128722; Cart (3)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <div class="page-banner" role="banner" aria-label="About page">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span aria-hidden="true">&#8250;</span>
+                    <span aria-current="page">About Us</span>
+                </nav>
+                <h1>About Edmilson</h1>
+                <p>Our story, our mission, and the passionate team behind every print</p>
+            </div>
+        </div>
+
+        <!-- OUR STORY -->
+        <section class="section" aria-labelledby="story-heading">
+            <div class="container">
+                <div class="grid-2" style="align-items:center;gap:50px;">
+                    <div>
+                        <div class="about-image-box" aria-label="Edmilson studio illustration" role="img">
+                            &#128444;
+                        </div>
+                    </div>
+                    <div>
+                        <h2 id="story-heading">Our Story</h2>
+                        <div class="underline" aria-hidden="true" style="margin:12px 0 20px;"></div>
+                        <p>Edmilson Graphic &amp; Photography was founded in 2012 in Tema, Ghana, by Edmilson Andoh — a
+                            passionate graphic designer and photographer with a vision to bring world-class printing
+                            quality to Ghanaian businesses and individuals.</p>
+                        <p>What started as a small one-room print shop has grown into a full-service creative studio
+                            offering custom T-shirts, business cards, banners, flyers, personalised gifts, and
+                            professional photography. Our e-commerce platform, launched in 2019, has allowed us to serve
+                            clients across Ghana and the West African sub-region.</p>
+                        <p>Today, we are proud to have completed over 50,000 orders for more than 5,000 satisfied
+                            clients — from solo entrepreneurs to major corporations and government institutions.</p>
+                        <a href="products.html" class="btn btn-primary">Explore Our Products</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MISSION & VALUES -->
+        <section class="section section-alt" aria-labelledby="mission-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="mission-heading">Mission &amp; Values</h2>
+                    <p>The principles that guide everything we do at Edmilson.</p>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+
+                <div class="grid-3" role="list">
+                    <article class="service-card" role="listitem">
+                        <div class="service-icon" aria-hidden="true">&#127775;</div>
+                        <h3>Quality First</h3>
+                        <p>Every order, big or small, receives the same meticulous attention to detail. We use only
+                            premium materials and state-of-the-art printing equipment to guarantee outstanding results.
+                        </p>
+                    </article>
+                    <article class="service-card" role="listitem">
+                        <div class="service-icon" aria-hidden="true">&#128101;</div>
+                        <h3>Customer Focused</h3>
+                        <p>Your satisfaction is our success. From the first order to delivery, our team is dedicated to
+                            providing a seamless, friendly experience and we offer a quality guarantee on every product.
+                        </p>
+                    </article>
+                    <article class="service-card" role="listitem">
+                        <div class="service-icon" aria-hidden="true">&#127757;</div>
+                        <h3>Community Driven</h3>
+                        <p>We believe in supporting local businesses and the communities we serve. Our business
+                            reinvests in skills training, youth employment, and local supplier partnerships across
+                            Ghana.</p>
+                    </article>
+                </div>
+
+                <!-- What sets us apart -->
+                <div class="grid-2" style="margin-top:60px; align-items:center; gap:50px;">
+                    <div>
+                        <h3 style="margin-bottom:20px;">Why Choose Edmilson?</h3>
+                        <ul class="feature-list" role="list" aria-label="Key features">
+                            <li><span class="check" aria-hidden="true">&#10003;</span> Fast turnaround — most orders
+                                ready in 24–48 hours</li>
+                            <li><span class="check" aria-hidden="true">&#10003;</span> Free design consultation with
+                                every order</li>
+                            <li><span class="check" aria-hidden="true">&#10003;</span> Bulk discounts for corporate and
+                                institutional orders</li>
+                            <li><span class="check" aria-hidden="true">&#10003;</span> Secure online payment with SSL
+                                &amp; PCI DSS compliance</li>
+                            <li><span class="check" aria-hidden="true">&#10003;</span> Nationwide delivery across Ghana
+                            </li>
+                            <li><span class="check" aria-hidden="true">&#10003;</span> 100% satisfaction guarantee</li>
+                            <li><span class="check" aria-hidden="true">&#10003;</span> Dedicated customer support
+                                (WhatsApp, email, phone)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="stats-strip" style="border-radius:var(--border-radius);padding:40px 30px;">
+                            <div class="stats-grid" style="grid-template-columns:1fr 1fr;">
+                                <div class="stat-item">
+                                    <h3>2012</h3>
+                                    <p>Founded</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>5,000+</h3>
+                                    <p>Clients</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>50K+</h3>
+                                    <p>Orders</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>12+</h3>
+                                    <p>Years</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEAM SECTION -->
+        <section class="section" aria-labelledby="team-heading" id="team">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="team-heading">Meet Our Team</h2>
+                    <p>The creative minds and skilled hands behind every Edmilson product.</p>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+
+                <div class="grid-4" role="list" aria-label="Team members">
+                    <article class="team-card" role="listitem">
+                        <div class="team-avatar" aria-label="Edmilson Andoh photo" role="img">&#128104;</div>
+                        <div class="card-body">
+                            <h4>Edmilson Andoh</h4>
+                            <p>Founder &amp; Creative Director</p>
+                            <small style="color:var(--gray);font-size:0.82rem;">12+ years in graphic design &amp;
+                                photography. Passionate about visual storytelling.</small>
+                        </div>
+                    </article>
+
+                    <article class="team-card" role="listitem">
+                        <div class="team-avatar" aria-label="Akosua Mensah photo" role="img"
+                            style="background:linear-gradient(135deg,#e94560,#c73652);">&#128105;</div>
+                        <div class="card-body">
+                            <h4>Akosua Mensah</h4>
+                            <p>Head of Print Production</p>
+                            <small style="color:var(--gray);font-size:0.82rem;">Expert in large-format printing, colour
+                                management, and quality assurance.</small>
+                        </div>
+                    </article>
+
+                    <article class="team-card" role="listitem">
+                        <div class="team-avatar" aria-label="Kwame Boateng photo" role="img"
+                            style="background:linear-gradient(135deg,#f5a623,#e8881a);">&#128104;</div>
+                        <div class="card-body">
+                            <h4>Kwame Boateng</h4>
+                            <p>Lead Photographer</p>
+                            <small style="color:var(--gray);font-size:0.82rem;">Award-winning photographer specialising
+                                in product, event, and portrait photography.</small>
+                        </div>
+                    </article>
+
+                    <article class="team-card" role="listitem">
+                        <div class="team-avatar" aria-label="Abena Owusu photo" role="img"
+                            style="background:linear-gradient(135deg,#25D366,#128C7E);">&#128105;</div>
+                        <div class="card-body">
+                            <h4>Abena Owusu</h4>
+                            <p>Customer Relations Manager</p>
+                            <small style="color:var(--gray);font-size:0.82rem;">Dedicated to ensuring every client
+                                receives exceptional service from quote to delivery.</small>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section section-alt" aria-labelledby="cta-heading">
+            <div class="container" style="text-align:center;">
+                <h2 id="cta-heading">Ready to Start Your Project?</h2>
+                <p style="color:var(--gray);max-width:500px;margin:16px auto 32px;">Whether you need 10 T-shirts or
+                    10,000 flyers, we have the expertise and equipment to deliver exceptional results.</p>
+                <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+                    <a href="products.html" class="btn btn-primary">Shop Now</a>
+                    <a href="contact.html" class="btn btn-dark">Get a Quote</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" aria-label="Edmilson Home">
+                        <img src="media/logo.png" alt="Edmilson Graphic and Photography Logo" class="logo-img">
+                    </a>
+                    <p>Ghana's trusted custom print and photography studio since 2012.</p>
+                    <div class="footer-social" aria-label="Social media links">
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook">f</a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram">&#128247;</a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Twitter">&#120143;</a>
+                        <a href="https://wa.me/233240000000" target="_blank" rel="noopener noreferrer"
+                            aria-label="WhatsApp">&#128172;</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+233240000000">&#128222; +233 24 000 0000</a></li>
+                        <li><a href="mailto:info@edmilson.com">&#128231; info@edmilson.com</a></li>
+                        <li><a href="#">&#128205; Community 5, Tema, Ghana</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Edmilson Graphic &amp; Photography. All rights reserved.</p>
+                <div class="footer-badges" aria-label="Security certifications">
+                    <span>&#128274; SSL Secured</span>
+                    <span>&#9989; PCI DSS Compliant</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const nav = document.getElementById('main-nav');
+        hamburger.addEventListener('click', function () {
+            const isOpen = nav.classList.toggle('open');
+            hamburger.classList.toggle('open', isOpen);
+            hamburger.setAttribute('aria-expanded', isOpen);
+        });
+        function doSiteSearch() {
+            const q = document.getElementById('site-search').value.trim();
+            if (q) alert('Searching for: ' + q);
+        }
+        document.getElementById('site-search').addEventListener('keydown', function (e) { if (e.key === 'Enter') doSiteSearch(); });
+        let baseFontSize = 16;
+        function changeFontSize(dir) {
+            if (dir === 0) { baseFontSize = 16; } else { baseFontSize = Math.max(12, Math.min(22, baseFontSize + dir * 2)); }
+            document.documentElement.style.fontSize = baseFontSize + 'px';
+        }
+        function toggleContrast() { document.body.classList.toggle('high-contrast'); }
+    </script>
+</body>
+
+</html>
