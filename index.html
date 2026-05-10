@@ -8,6 +8,8 @@
         content="Edmilson Graphic & Photography - Premium custom printing for T-shirts, business cards, banners, and professional photography services.">
     <title>Edmilson Graphic &amp; Photography | Home</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest">        lucide.createIcons();
+    </script>
 </head>
 
 <body>
@@ -40,7 +42,7 @@
             <div class="search-bar" role="search">
                 <input type="search" id="site-search" placeholder="Search products..." aria-label="Search products"
                     autocomplete="off">
-                <button type="button" onclick="doSiteSearch()" aria-label="Submit search">&#128269;</button>
+                <button type="button" onclick="doSiteSearch()" aria-label="Submit search"><i data-lucide="search"></i></button>
             </div>
 
             <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false"
@@ -54,7 +56,7 @@
                 <a href="portfolio.html">Portfolio</a>
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
-                <a href="cart.html" class="nav-cta">&#128722; Cart (3)</a>
+                <a href="cart.html" class="nav-cta"><i data-lucide="shopping-cart"></i> Cart (3)</a>
             </nav>
         </div>
     </header>
@@ -95,7 +97,7 @@
 
                 <div class="grid-3" role="list">
                     <article class="service-card" role="listitem">
-                        <div class="service-icon" aria-hidden="true">&#128248;</div>
+                        <div class="service-icon" aria-hidden="true"><i data-lucide="shirt"></i></div>
                         <h3>Custom T-Shirts</h3>
                         <p>High-quality screen printing and DTG printing for individuals, teams, events, and corporate
                             orders. Any design, any quantity.</p>
@@ -104,7 +106,7 @@
                     </article>
 
                     <article class="service-card" role="listitem">
-                        <div class="service-icon" aria-hidden="true">&#128198;</div>
+                        <div class="service-icon" aria-hidden="true"><i data-lucide="contact"></i></div>
                         <h3>Business Cards</h3>
                         <p>Professional business cards in matte, gloss, or textured finishes. Make a lasting first
                             impression that stands out.</p>
@@ -113,7 +115,7 @@
                     </article>
 
                     <article class="service-card" role="listitem">
-                        <div class="service-icon" aria-hidden="true">&#128444;</div>
+                        <div class="service-icon" aria-hidden="true"><i data-lucide="camera"></i></div>
                         <h3>Photography</h3>
                         <p>Studio and outdoor photography for portraits, products, events, and corporate branding.
                             Stunning images guaranteed.</p>
@@ -122,7 +124,7 @@
                     </article>
 
                     <article class="service-card" role="listitem">
-                        <div class="service-icon" aria-hidden="true">&#127987;</div>
+                        <div class="service-icon" aria-hidden="true"><i data-lucide="flag"></i></div>
                         <h3>Banners &amp; Signage</h3>
                         <p>Large-format printing for rollup banners, billboards, event backdrops, and outdoor signage.
                             Vivid and durable.</p>
@@ -131,7 +133,7 @@
                     </article>
 
                     <article class="service-card" role="listitem">
-                        <div class="service-icon" aria-hidden="true">&#128203;</div>
+                        <div class="service-icon" aria-hidden="true"><i data-lucide="file-text"></i></div>
                         <h3>Flyers &amp; Brochures</h3>
                         <p>Full-colour flyers, tri-fold brochures, catalogues, and marketing materials for any campaign
                             or event.</p>
@@ -140,7 +142,7 @@
                     </article>
 
                     <article class="service-card" role="listitem">
-                        <div class="service-icon" aria-hidden="true">&#127873;</div>
+                        <div class="service-icon" aria-hidden="true"><i data-lucide="gift"></i></div>
                         <h3>Custom Gifts</h3>
                         <p>Personalised mugs, phone cases, tote bags, caps, and more — perfect gifts for every occasion
                             and corporate giveaway.</p>
@@ -185,7 +187,7 @@
 
                 <!-- On-page text search -->
                 <div class="page-search-bar" role="search" aria-label="Search this page">
-                    <span aria-hidden="true">&#128269;</span>
+                    <span aria-hidden="true"><i data-lucide="search"></i></span>
                     <input type="text" id="pageSearch" placeholder="Search products on this page..."
                         aria-label="Search products on this page" oninput="highlightText(this.value)">
                     <button onclick="highlightText(document.getElementById('pageSearch').value)"
@@ -195,7 +197,7 @@
                 <div class="grid-4" id="products-container" role="list">
                     <article class="card" role="listitem">
                         <div class="badge">Best Seller</div>
-                        <div class="card-img" aria-label="Custom T-shirt product image" role="img">&#128248;</div>
+                        <div class="card-img" aria-label="Custom T-shirt product image" role="img"><i data-lucide="shirt"></i></div>
                         <div class="card-body">
                             <h3>Premium Custom T-Shirt</h3>
                             <p>100% cotton, full-colour DTG print. Minimum 1 unit.</p>
@@ -212,7 +214,7 @@
 
                     <article class="card" role="listitem">
                         <div class="badge badge-gold">New</div>
-                        <div class="card-img" aria-label="Business card product image" role="img">&#128198;</div>
+                        <div class="card-img" aria-label="Business card product image" role="img"><i data-lucide="contact"></i></div>
                         <div class="card-body">
                             <h3>Matte Business Cards</h3>
                             <p>Premium matte lamination, 350gsm. Pack of 100.</p>
@@ -227,7 +229,7 @@
                     </article>
 
                     <article class="card" role="listitem">
-                        <div class="card-img" aria-label="Roll-up banner product image" role="img">&#127987;</div>
+                        <div class="card-img" aria-label="Roll-up banner product image" role="img"><i data-lucide="flag"></i></div>
                         <div class="card-body">
                             <h3>Roll-Up Banner 85x200cm</h3>
                             <p>Full HD print on premium vinyl with stand included.</p>
@@ -244,7 +246,7 @@
 
                     <article class="card" role="listitem">
                         <div class="badge">Popular</div>
-                        <div class="card-img" aria-label="Photo portrait product image" role="img">&#128444;</div>
+                        <div class="card-img" aria-label="Photo portrait product image" role="img"><i data-lucide="camera"></i></div>
                         <div class="card-body">
                             <h3>Portrait Photo Session</h3>
                             <p>1-hour studio session, 20 edited digital images.</p>
@@ -336,7 +338,7 @@
                     </a>
                     <a href="https://instagram.com" class="social-btn instagram" target="_blank"
                         rel="noopener noreferrer" role="listitem" aria-label="Follow us on Instagram">
-                        <span aria-hidden="true">&#128247;</span> Instagram
+                        <span aria-hidden="true"><i data-lucide="instagram"></i></span> Instagram
                     </a>
                     <a href="https://twitter.com" class="social-btn twitter" target="_blank" rel="noopener noreferrer"
                         role="listitem" aria-label="Follow us on Twitter">
@@ -344,11 +346,11 @@
                     </a>
                     <a href="https://youtube.com" class="social-btn youtube" target="_blank" rel="noopener noreferrer"
                         role="listitem" aria-label="Subscribe on YouTube">
-                        <span aria-hidden="true">&#9654;</span> YouTube
+                        <span aria-hidden="true"><i data-lucide="play"></i></span> YouTube
                     </a>
                     <a href="https://wa.me/233240000000" class="social-btn whatsapp" target="_blank"
                         rel="noopener noreferrer" role="listitem" aria-label="Chat with us on WhatsApp">
-                        <span aria-hidden="true">&#128172;</span> WhatsApp
+                        <span aria-hidden="true"><i data-lucide="message-circle"></i></span> WhatsApp
                     </a>
                     <a href="https://linkedin.com" class="social-btn linkedin" target="_blank" rel="noopener noreferrer"
                         role="listitem" aria-label="Connect on LinkedIn">
@@ -360,37 +362,37 @@
                 <div class="grid-2" style="max-width:900px;margin:0 auto;">
                     <div class="social-feed" role="region" aria-label="Instagram newsfeed">
                         <div class="feed-header">
-                            <div class="feed-logo" aria-hidden="true">&#128247;</div>
+                            <div class="feed-logo" aria-hidden="true"><i data-lucide="instagram"></i></div>
                             <div>
                                 <span>@edmilson_prints</span>
                                 <small>Instagram Feed</small>
                             </div>
                         </div>
                         <div class="feed-post">
-                            <p>&#128248; Just finished a batch of 300 custom hoodies for @GhanaYouthSummit 2024! The
+                            <p><i data-lucide="shirt"></i> Just finished a batch of 300 custom hoodies for @GhanaYouthSummit 2024! The
                                 print quality is fire &#128293; Check out our portfolio for more. #CustomPrint
                                 #GhanaPrinting</p>
                             <div class="feed-post-meta">
                                 <span>&#10084; 142 likes</span>
-                                <span>&#128172; 28 comments</span>
+                                <span><i data-lucide="message-circle"></i> 28 comments</span>
                                 <span>2 hours ago</span>
                             </div>
                         </div>
                         <div class="feed-post">
                             <p>&#127775; New in! Gloss UV business cards are now available. Perfect for real estate,
-                                hospitality, and luxury brands. DM us to order! &#128198; #BusinessCards #Accra</p>
+                                hospitality, and luxury brands. DM us to order! <i data-lucide="contact"></i> #BusinessCards #Accra</p>
                             <div class="feed-post-meta">
                                 <span>&#10084; 89 likes</span>
-                                <span>&#128172; 14 comments</span>
+                                <span><i data-lucide="message-circle"></i> 14 comments</span>
                                 <span>1 day ago</span>
                             </div>
                         </div>
                         <div class="feed-post">
-                            <p>Behind the scenes from yesterday's corporate headshot session &#128444;&#65039; Our
+                            <p>Behind the scenes from yesterday's corporate headshot session <i data-lucide="camera"></i>&#65039; Our
                                 studio is fully equipped for professional photography. Book via the link in bio!</p>
                             <div class="feed-post-meta">
                                 <span>&#10084; 210 likes</span>
-                                <span>&#128172; 36 comments</span>
+                                <span><i data-lucide="message-circle"></i> 36 comments</span>
                                 <span>3 days ago</span>
                             </div>
                         </div>
@@ -410,7 +412,7 @@
                             </p>
                             <div class="feed-post-meta">
                                 <span>&#128077; 88 likes</span>
-                                <span>&#128172; 22 comments</span>
+                                <span><i data-lucide="message-circle"></i> 22 comments</span>
                                 <span>5 hours ago</span>
                             </div>
                         </div>
@@ -420,7 +422,7 @@
                                 videos!</p>
                             <div class="feed-post-meta">
                                 <span>&#128077; 156 likes</span>
-                                <span>&#128172; 41 comments</span>
+                                <span><i data-lucide="message-circle"></i> 41 comments</span>
                                 <span>2 days ago</span>
                             </div>
                         </div>
@@ -429,7 +431,7 @@
                                 needed for standard print orders. Visit us at Tema Community 5!</p>
                             <div class="feed-post-meta">
                                 <span>&#128077; 47 likes</span>
-                                <span>&#128172; 9 comments</span>
+                                <span><i data-lucide="message-circle"></i> 9 comments</span>
                                 <span>4 days ago</span>
                             </div>
                         </div>
@@ -454,13 +456,13 @@
                         <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
                             aria-label="Facebook">f</a>
                         <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
-                            aria-label="Instagram">&#128247;</a>
+                            aria-label="Instagram"><i data-lucide="instagram"></i></a>
                         <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
                             aria-label="Twitter">&#120143;</a>
                         <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"
-                            aria-label="YouTube">&#9654;</a>
+                            aria-label="YouTube"><i data-lucide="play"></i></a>
                         <a href="https://wa.me/233240000000" target="_blank" rel="noopener noreferrer"
-                            aria-label="WhatsApp">&#128172;</a>
+                            aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
                     </div>
                 </div>
 
@@ -491,10 +493,10 @@
                 <div class="footer-col">
                     <h4>Contact</h4>
                     <ul>
-                        <li><a href="tel:+233240000000">&#128222; +233 24 000 0000</a></li>
-                        <li><a href="mailto:info@edmilson.com">&#128231; info@edmilson.com</a></li>
-                        <li><a href="#">&#128205; Community 5, Tema, Ghana</a></li>
-                        <li><a href="#">&#128336; Mon–Sat: 8AM – 6PM</a></li>
+                        <li><a href="tel:+233240000000"><i data-lucide="phone"></i> +233 24 000 0000</a></li>
+                        <li><a href="mailto:info@edmilson.com"><i data-lucide="mail"></i> info@edmilson.com</a></li>
+                        <li><a href="#"><i data-lucide="map-pin"></i> Community 5, Tema, Ghana</a></li>
+                        <li><a href="#"><i data-lucide="clock"></i> Mon–Sat: 8AM – 6PM</a></li>
                     </ul>
                 </div>
             </div>
@@ -502,9 +504,9 @@
             <div class="footer-bottom">
                 <p>&copy; 2024 Edmilson Graphic &amp; Photography. All rights reserved.</p>
                 <div class="footer-badges" aria-label="Security certifications">
-                    <span>&#128274; SSL Secured</span>
-                    <span>&#9989; PCI DSS Compliant</span>
-                    <span>&#127759; Secure Payments</span>
+                    <span><i data-lucide="lock"></i> SSL Secured</span>
+                    <span><i data-lucide="check-circle"></i> PCI DSS Compliant</span>
+                    <span><i data-lucide="globe"></i> Secure Payments</span>
                 </div>
             </div>
         </div>
@@ -555,6 +557,7 @@
         function toggleContrast() {
             document.body.classList.toggle('high-contrast');
         }
+            lucide.createIcons();
     </script>
 </body>
 

@@ -8,6 +8,8 @@
         content="Learn about Edmilson Graphic & Photography - our story, mission, team, and commitment to quality printing and photography in Ghana.">
     <title>About Us | Edmilson Graphic &amp; Photography</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest">        lucide.createIcons();
+    </script>
 </head>
 
 <body>
@@ -33,7 +35,7 @@
             <div class="search-bar" role="search">
                 <input type="search" id="site-search" placeholder="Search products..." aria-label="Search products"
                     autocomplete="off">
-                <button type="button" onclick="doSiteSearch()" aria-label="Submit search">&#128269;</button>
+                <button type="button" onclick="doSiteSearch()" aria-label="Submit search"><i data-lucide="search"></i></button>
             </div>
             <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false"
                 aria-controls="main-nav">
@@ -45,7 +47,7 @@
                 <a href="portfolio.html">Portfolio</a>
                 <a href="about.html" class="active" aria-current="page">About</a>
                 <a href="contact.html">Contact</a>
-                <a href="cart.html" class="nav-cta">&#128722; Cart (3)</a>
+                <a href="cart.html" class="nav-cta"><i data-lucide="shopping-cart"></i> Cart (3)</a>
             </nav>
         </div>
     </header>
@@ -70,7 +72,7 @@
                 <div class="grid-2" style="align-items:center;gap:50px;">
                     <div>
                         <div class="about-image-box" aria-label="Edmilson studio illustration" role="img">
-                            &#128444;
+                            <i data-lucide="camera"></i>
                         </div>
                     </div>
                     <div>
@@ -129,18 +131,18 @@
                     <div>
                         <h3 style="margin-bottom:20px;">Why Choose Edmilson?</h3>
                         <ul class="feature-list" role="list" aria-label="Key features">
-                            <li><span class="check" aria-hidden="true">&#10003;</span> Fast turnaround — most orders
+                            <li><span class="check" aria-hidden="true"><i data-lucide="check"></i></span> Fast turnaround — most orders
                                 ready in 24–48 hours</li>
-                            <li><span class="check" aria-hidden="true">&#10003;</span> Free design consultation with
+                            <li><span class="check" aria-hidden="true"><i data-lucide="check"></i></span> Free design consultation with
                                 every order</li>
-                            <li><span class="check" aria-hidden="true">&#10003;</span> Bulk discounts for corporate and
+                            <li><span class="check" aria-hidden="true"><i data-lucide="check"></i></span> Bulk discounts for corporate and
                                 institutional orders</li>
-                            <li><span class="check" aria-hidden="true">&#10003;</span> Secure online payment with SSL
+                            <li><span class="check" aria-hidden="true"><i data-lucide="check"></i></span> Secure online payment with SSL
                                 &amp; PCI DSS compliance</li>
-                            <li><span class="check" aria-hidden="true">&#10003;</span> Nationwide delivery across Ghana
+                            <li><span class="check" aria-hidden="true"><i data-lucide="check"></i></span> Nationwide delivery across Ghana
                             </li>
-                            <li><span class="check" aria-hidden="true">&#10003;</span> 100% satisfaction guarantee</li>
-                            <li><span class="check" aria-hidden="true">&#10003;</span> Dedicated customer support
+                            <li><span class="check" aria-hidden="true"><i data-lucide="check"></i></span> 100% satisfaction guarantee</li>
+                            <li><span class="check" aria-hidden="true"><i data-lucide="check"></i></span> Dedicated customer support
                                 (WhatsApp, email, phone)</li>
                         </ul>
                     </div>
@@ -253,11 +255,11 @@
                         <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
                             aria-label="Facebook">f</a>
                         <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
-                            aria-label="Instagram">&#128247;</a>
+                            aria-label="Instagram"><i data-lucide="instagram"></i></a>
                         <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
                             aria-label="Twitter">&#120143;</a>
                         <a href="https://wa.me/233240000000" target="_blank" rel="noopener noreferrer"
-                            aria-label="WhatsApp">&#128172;</a>
+                            aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
                     </div>
                 </div>
                 <div class="footer-col">
@@ -280,17 +282,17 @@
                 <div class="footer-col">
                     <h4>Contact</h4>
                     <ul>
-                        <li><a href="tel:+233240000000">&#128222; +233 24 000 0000</a></li>
-                        <li><a href="mailto:info@edmilson.com">&#128231; info@edmilson.com</a></li>
-                        <li><a href="#">&#128205; Community 5, Tema, Ghana</a></li>
+                        <li><a href="tel:+233240000000"><i data-lucide="phone"></i> +233 24 000 0000</a></li>
+                        <li><a href="mailto:info@edmilson.com"><i data-lucide="mail"></i> info@edmilson.com</a></li>
+                        <li><a href="#"><i data-lucide="map-pin"></i> Community 5, Tema, Ghana</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2024 Edmilson Graphic &amp; Photography. All rights reserved.</p>
                 <div class="footer-badges" aria-label="Security certifications">
-                    <span>&#128274; SSL Secured</span>
-                    <span>&#9989; PCI DSS Compliant</span>
+                    <span><i data-lucide="lock"></i> SSL Secured</span>
+                    <span><i data-lucide="check-circle"></i> PCI DSS Compliant</span>
                 </div>
             </div>
         </div>
@@ -315,6 +317,7 @@
             document.documentElement.style.fontSize = baseFontSize + 'px';
         }
         function toggleContrast() { document.body.classList.toggle('high-contrast'); }
+            lucide.createIcons();
     </script>
 </body>
 

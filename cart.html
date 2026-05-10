@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Review your custom print orders and photography bookings in your cart. Edmilson Graphic & Photography ensures secure checkout and quality results.">
+    <title>Your Cart | Edmilson Graphic &amp; Photography</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="a11y-bar" role="toolbar" aria-label="Accessibility controls">
+        <span>Accessibility:</span>
+        <div class="font-size-controls">
+            <button class="font-size-btn" onclick="changeFontSize(-1)" aria-label="Decrease font size">A-</button>
+            <button class="font-size-btn" onclick="changeFontSize(0)" aria-label="Reset font size">A</button>
+            <button class="font-size-btn" onclick="changeFontSize(1)" aria-label="Increase font size">A+</button>
+        </div>
+        <button class="font-size-btn" onclick="toggleContrast()" aria-label="Toggle high contrast">&#9680;
+            Contrast</button>
+    </div>
+
+    <header role="banner">
+        <div class="header-inner">
+            <a href="index.html" class="logo" aria-label="Edmilson Graphic and Photography Home">
+                <img src="media/logo.png" alt="Edmilson Graphic and Photography Logo" class="logo-img">
+            </a>
+            <div class="search-bar" role="search">
+                <input type="search" id="site-search" placeholder="Search products..." aria-label="Search products"
+                    autocomplete="off">
+                <button type="button" onclick="doSiteSearch()" aria-label="Submit search"><i data-lucide="search"></i></button>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false"
+                aria-controls="main-nav">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="main-nav" role="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="cart.html" class="nav-cta active" aria-current="page"><i data-lucide="shopping-cart"></i> Cart (3)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <div class="page-banner" role="banner" aria-label="Cart page">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span aria-hidden="true">&#8250;</span>
+                    <span aria-current="page">Your Cart</span>
+                </nav>
+                <h1>Your Cart</h1>
+                <p>Review your items and proceed to secure checkout</p>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="container">
+                <div class="grid-2 cart-layout" style="grid-template-columns: 2fr 1fr; gap: 40px; align-items: start;">
+                    <div class="cart-table-wrap">
+                        <table class="cart-table" role="table">
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Price</th>
+                                    <th>Quantity</th>
+                                    <th>Total</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div style="display:flex; align-items:center; gap:15px;">
+                                            <div style="width:60px; height:60px; background:#eee; border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:1.5rem;">👕</div>
+                                            <div>
+                                                <strong style="display:block; color:var(--primary);">Premium Custom T-Shirt</strong>
+                                                <small style="color:var(--gray);">Size: M, Color: White</small>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>GH₵ 45.00</td>
+                                    <td>
+                                        <div class="qty-control">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" class="qty-input" value="2">
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </td>
+                                    <td>GH₵ 90.00</td>
+                                    <td><button style="background:none; border:none; color:var(--accent); cursor:pointer;"><i data-lucide="trash-2"></i></button></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div style="display:flex; align-items:center; gap:15px;">
+                                            <div style="width:60px; height:60px; background:#eee; border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:1.5rem;">🪪</div>
+                                            <div>
+                                                <strong style="display:block; color:var(--primary);">Matte Business Cards</strong>
+                                                <small style="color:var(--gray);">Pack of 100</small>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>GH₵ 80.00</td>
+                                    <td>
+                                        <div class="qty-control">
+                                            <button class="qty-btn">-</button>
+                                            <input type="text" class="qty-input" value="1">
+                                            <button class="qty-btn">+</button>
+                                        </div>
+                                    </td>
+                                    <td>GH₵ 80.00</td>
+                                    <td><button style="background:none; border:none; color:var(--accent); cursor:pointer;"><i data-lucide="trash-2"></i></button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="cart-summary">
+                        <h3>Order Summary</h3>
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span>GH₵ 170.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Delivery</span>
+                            <span>GH₵ 20.00</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Total</span>
+                            <span>GH₵ 190.00</span>
+                        </div>
+                        <button class="btn btn-primary" style="width:100%; margin-top:24px; justify-content:center;">Checkout Now <i data-lucide="arrow-right"></i></button>
+                        <p style="text-align:center; font-size:0.8rem; color:var(--gray); margin-top:16px;"><i data-lucide="lock" style="width:12px; height:12px;"></i> Secure SSL Encrypted Checkout</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" aria-label="Edmilson Home">
+                        <img src="media/logo.png" alt="Edmilson Graphic and Photography Logo" class="logo-img">
+                    </a>
+                    <p>Ghana's trusted custom print and photography studio since 2012.</p>
+                    <div class="footer-social" aria-label="Social media links">
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook">f</a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Twitter">X</a>
+                        <a href="https://wa.me/233240000000" target="_blank" rel="noopener noreferrer"
+                            aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="products.html#tshirts">Custom T-Shirts</a></li>
+                        <li><a href="products.html#cards">Business Cards</a></li>
+                        <li><a href="products.html#banners">Banners</a></li>
+                        <li><a href="products.html#flyers">Flyers</a></li>
+                        <li><a href="products.html#photography">Photography</a></li>
+                        <li><a href="products.html#gifts">Custom Gifts</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+233240000000"><i data-lucide="phone"></i> +233 24 000 0000</a></li>
+                        <li><a href="mailto:info@edmilson.com"><i data-lucide="mail"></i> info@edmilson.com</a></li>
+                        <li><a href="#"><i data-lucide="map-pin"></i> Community 5, Tema, Ghana</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Edmilson Graphic &amp; Photography. All rights reserved.</p>
+                <div class="footer-badges" aria-label="Security certifications">
+                    <span><i data-lucide="lock" style="width:12px; height:12px;"></i> SSL Secured</span>
+                    <span><i data-lucide="check-circle" style="width:12px; height:12px;"></i> PCI DSS Compliant</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        
+        const hamburger = document.getElementById('hamburger');
+        const nav = document.getElementById('main-nav');
+        hamburger.addEventListener('click', function () {
+            const isOpen = nav.classList.toggle('open');
+            hamburger.classList.toggle('open', isOpen);
+            hamburger.setAttribute('aria-expanded', isOpen);
+        });
+
+        function doSiteSearch() {
+            const q = document.getElementById('site-search').value.trim();
+            if (q) alert('Searching for: ' + q);
+        }
+        document.getElementById('site-search').addEventListener('keydown', function (e) { if (e.key === 'Enter') doSiteSearch(); });
+
+        let baseFontSize = 16;
+        function changeFontSize(dir) {
+            if (dir === 0) { baseFontSize = 16; } else { baseFontSize = Math.max(12, Math.min(22, baseFontSize + dir * 2)); }
+            document.documentElement.style.fontSize = baseFontSize + 'px';
+        }
+        function toggleContrast() { document.body.classList.toggle('high-contrast'); }
+    </script>
+</body>
+
+</html>

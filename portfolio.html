@@ -8,6 +8,8 @@
         content="Edmilson Graphic & Photography Portfolio - View our best work in custom printing, branding, and professional photography.">
     <title>Portfolio | Edmilson Graphic &amp; Photography</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest">        lucide.createIcons();
+    </script>
 </head>
 
 <body>
@@ -33,7 +35,7 @@
             <div class="search-bar" role="search">
                 <input type="search" id="site-search" placeholder="Search products..." aria-label="Search products"
                     autocomplete="off">
-                <button type="button" onclick="doSiteSearch()" aria-label="Submit search">&#128269;</button>
+                <button type="button" onclick="doSiteSearch()" aria-label="Submit search"><i data-lucide="search"></i></button>
             </div>
             <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false"
                 aria-controls="main-nav">
@@ -45,7 +47,7 @@
                 <a href="portfolio.html" class="active" aria-current="page">Portfolio</a>
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
-                <a href="cart.html" class="nav-cta">&#128722; Cart (3)</a>
+                <a href="cart.html" class="nav-cta"><i data-lucide="shopping-cart"></i> Cart (3)</a>
             </nav>
         </div>
     </header>
@@ -70,7 +72,7 @@
 
                 <!-- On-page search -->
                 <div class="page-search-bar" role="search" aria-label="Search portfolio">
-                    <span aria-hidden="true">&#128269;</span>
+                    <span aria-hidden="true"><i data-lucide="search"></i></span>
                     <input type="text" id="pageSearch" placeholder="Search portfolio items..."
                         aria-label="Search portfolio" oninput="highlightText(this.value,'gallery-container')">
                     <button
@@ -95,7 +97,7 @@
 
                     <div class="gallery-item" data-category="printing" role="listitem" tabindex="0"
                         aria-label="Corporate T-shirt branding project">
-                        <div class="gallery-placeholder" aria-hidden="true">&#128248;</div>
+                        <div class="gallery-placeholder" aria-hidden="true"><i data-lucide="shirt"></i></div>
                         <div class="gallery-overlay">
                             <h4>Corporate T-Shirt Branding</h4>
                             <p>300 units for Ghana Youth Summit 2024</p>
@@ -104,7 +106,7 @@
 
                     <div class="gallery-item" data-category="photography" role="listitem" tabindex="0"
                         aria-label="Product photography project">
-                        <div class="gallery-placeholder" aria-hidden="true">&#128444;</div>
+                        <div class="gallery-placeholder" aria-hidden="true"><i data-lucide="camera"></i></div>
                         <div class="gallery-overlay">
                             <h4>Product Photography</h4>
                             <p>E-commerce catalogue for a local fashion brand</p>
@@ -113,7 +115,7 @@
 
                     <div class="gallery-item" data-category="branding" role="listitem" tabindex="0"
                         aria-label="Business card design project">
-                        <div class="gallery-placeholder" aria-hidden="true">&#128198;</div>
+                        <div class="gallery-placeholder" aria-hidden="true"><i data-lucide="contact"></i></div>
                         <div class="gallery-overlay">
                             <h4>Premium Business Cards</h4>
                             <p>Gloss UV cards for Accra law firm</p>
@@ -122,7 +124,7 @@
 
                     <div class="gallery-item" data-category="events" role="listitem" tabindex="0"
                         aria-label="Event backdrop project">
-                        <div class="gallery-placeholder" aria-hidden="true">&#127987;</div>
+                        <div class="gallery-placeholder" aria-hidden="true"><i data-lucide="flag"></i></div>
                         <div class="gallery-overlay">
                             <h4>Event Backdrop</h4>
                             <p>3x2m branded backdrop for product launch</p>
@@ -140,7 +142,7 @@
 
                     <div class="gallery-item" data-category="printing" role="listitem" tabindex="0"
                         aria-label="Custom mug printing project">
-                        <div class="gallery-placeholder" aria-hidden="true">&#9749;</div>
+                        <div class="gallery-placeholder" aria-hidden="true"><i data-lucide="cup-soda"></i></div>
                         <div class="gallery-overlay">
                             <h4>Custom Branded Mugs</h4>
                             <p>500-unit corporate gift order</p>
@@ -149,7 +151,7 @@
 
                     <div class="gallery-item" data-category="branding" role="listitem" tabindex="0"
                         aria-label="Brochure design project">
-                        <div class="gallery-placeholder" aria-hidden="true">&#128209;</div>
+                        <div class="gallery-placeholder" aria-hidden="true"><i data-lucide="file-text"></i></div>
                         <div class="gallery-overlay">
                             <h4>Tri-Fold Brochure</h4>
                             <p>Marketing materials for real estate firm</p>
@@ -167,7 +169,7 @@
 
                     <div class="gallery-item" data-category="printing" role="listitem" tabindex="0"
                         aria-label="Tote bag printing project">
-                        <div class="gallery-placeholder" aria-hidden="true">&#128717;</div>
+                        <div class="gallery-placeholder" aria-hidden="true"><i data-lucide="shopping-bag"></i></div>
                         <div class="gallery-overlay">
                             <h4>Eco Tote Bags</h4>
                             <p>200 branded bags for NGO awareness campaign</p>
@@ -202,7 +204,7 @@
                     <p style="color:var(--gray);">Watch our team in action — from design to delivery.</p>
                     <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary"
                         style="margin-top:12px;" aria-label="Watch more videos on our YouTube channel">
-                        &#9654; Watch More on YouTube
+                        <i data-lucide="play"></i> Watch More on YouTube
                     </a>
                 </div>
             </div>
@@ -254,11 +256,11 @@
                         <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
                             aria-label="Facebook">f</a>
                         <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
-                            aria-label="Instagram">&#128247;</a>
+                            aria-label="Instagram"><i data-lucide="instagram"></i></a>
                         <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
                             aria-label="Twitter">&#120143;</a>
                         <a href="https://wa.me/233240000000" target="_blank" rel="noopener noreferrer"
-                            aria-label="WhatsApp">&#128172;</a>
+                            aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
                     </div>
                 </div>
                 <div class="footer-col">
@@ -281,17 +283,17 @@
                 <div class="footer-col">
                     <h4>Contact</h4>
                     <ul>
-                        <li><a href="tel:+233240000000">&#128222; +233 24 000 0000</a></li>
-                        <li><a href="mailto:info@edmilson.com">&#128231; info@edmilson.com</a></li>
-                        <li><a href="#">&#128205; Community 5, Tema, Ghana</a></li>
+                        <li><a href="tel:+233240000000"><i data-lucide="phone"></i> +233 24 000 0000</a></li>
+                        <li><a href="mailto:info@edmilson.com"><i data-lucide="mail"></i> info@edmilson.com</a></li>
+                        <li><a href="#"><i data-lucide="map-pin"></i> Community 5, Tema, Ghana</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2024 Edmilson Graphic &amp; Photography. All rights reserved.</p>
                 <div class="footer-badges" aria-label="Security certifications">
-                    <span>&#128274; SSL Secured</span>
-                    <span>&#9989; PCI DSS Compliant</span>
+                    <span><i data-lucide="lock"></i> SSL Secured</span>
+                    <span><i data-lucide="check-circle"></i> PCI DSS Compliant</span>
                 </div>
             </div>
         </div>
@@ -342,6 +344,7 @@
             document.documentElement.style.fontSize = baseFontSize + 'px';
         }
         function toggleContrast() { document.body.classList.toggle('high-contrast'); }
+            lucide.createIcons();
     </script>
 </body>
 

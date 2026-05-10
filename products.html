@@ -8,6 +8,8 @@
         content="Browse Edmilson Graphic & Photography's full range of custom printing products — T-shirts, business cards, banners, flyers, gifts and photography sessions.">
     <title>Products | Edmilson Graphic &amp; Photography</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest">        lucide.createIcons();
+    </script>
 </head>
 
 <body>
@@ -33,7 +35,7 @@
             <div class="search-bar" role="search">
                 <input type="search" id="site-search" placeholder="Search products..." aria-label="Search products"
                     autocomplete="off">
-                <button type="button" onclick="doSiteSearch()" aria-label="Submit search">&#128269;</button>
+                <button type="button" onclick="doSiteSearch()" aria-label="Submit search"><i data-lucide="search"></i></button>
             </div>
             <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false"
                 aria-controls="main-nav">
@@ -45,7 +47,7 @@
                 <a href="portfolio.html">Portfolio</a>
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
-                <a href="cart.html" class="nav-cta">&#128722; Cart (3)</a>
+                <a href="cart.html" class="nav-cta"><i data-lucide="shopping-cart"></i> Cart (3)</a>
             </nav>
         </div>
     </header>
@@ -71,7 +73,7 @@
                 <!-- On-page search -->
                 <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:30px;">
                     <div class="page-search-bar" role="search" aria-label="Search this page" style="margin-bottom:0;">
-                        <span aria-hidden="true">&#128269;</span>
+                        <span aria-hidden="true"><i data-lucide="search"></i></span>
                         <input type="text" id="pageSearch" placeholder="Search products on this page..."
                             aria-label="Search products on this page"
                             oninput="highlightText(this.value,'all-products')">
@@ -103,7 +105,7 @@
                     <!-- T-SHIRTS -->
                     <article class="card" data-category="tshirts" role="listitem" id="tshirts">
                         <div class="badge">Best Seller</div>
-                        <div class="card-img" aria-label="Custom T-shirt" role="img">&#128248;</div>
+                        <div class="card-img" aria-label="Custom T-shirt" role="img"><i data-lucide="shirt"></i></div>
                         <div class="card-body">
                             <h3>Premium Custom T-Shirt</h3>
                             <p>100% cotton, full-colour DTG print. Minimum 1 unit. S–3XL sizes.</p>
@@ -116,7 +118,7 @@
                     </article>
 
                     <article class="card" data-category="tshirts" role="listitem">
-                        <div class="card-img" aria-label="Polo shirt" role="img">&#128084;</div>
+                        <div class="card-img" aria-label="Polo shirt" role="img"><i data-lucide="shirt"></i></div>
                         <div class="card-body">
                             <h3>Custom Polo Shirt</h3>
                             <p>Embroidered or printed logo on premium polo. Corporate orders welcome.</p>
@@ -130,7 +132,7 @@
 
                     <article class="card" data-category="tshirts" role="listitem">
                         <div class="badge badge-gold">New</div>
-                        <div class="card-img" aria-label="Custom hoodie" role="img">&#129514;</div>
+                        <div class="card-img" aria-label="Custom hoodie" role="img"><i data-lucide="shirt"></i></div>
                         <div class="card-body">
                             <h3>Custom Hoodie</h3>
                             <p>Fleece-lined hoodie with full front or back print. Bulk discounts available.</p>
@@ -145,7 +147,7 @@
                     <!-- BUSINESS CARDS -->
                     <article class="card" data-category="cards" role="listitem" id="cards">
                         <div class="badge badge-gold">New</div>
-                        <div class="card-img" aria-label="Matte business cards" role="img">&#128198;</div>
+                        <div class="card-img" aria-label="Matte business cards" role="img"><i data-lucide="contact"></i></div>
                         <div class="card-body">
                             <h3>Matte Business Cards</h3>
                             <p>Premium matte lamination, 350gsm. Pack of 100.</p>
@@ -158,7 +160,7 @@
                     </article>
 
                     <article class="card" data-category="cards" role="listitem">
-                        <div class="card-img" aria-label="Gloss business cards" role="img">&#128203;</div>
+                        <div class="card-img" aria-label="Gloss business cards" role="img"><i data-lucide="file-text"></i></div>
                         <div class="card-body">
                             <h3>Gloss UV Business Cards</h3>
                             <p>High-gloss UV coating for a premium, eye-catching finish. Pack of 100.</p>
@@ -172,7 +174,7 @@
 
                     <!-- BANNERS -->
                     <article class="card" data-category="banners" role="listitem" id="banners">
-                        <div class="card-img" aria-label="Roll-up banner" role="img">&#127987;</div>
+                        <div class="card-img" aria-label="Roll-up banner" role="img"><i data-lucide="flag"></i></div>
                         <div class="card-body">
                             <h3>Roll-Up Banner 85x200cm</h3>
                             <p>Full HD print on premium vinyl with retractable stand included.</p>
@@ -201,7 +203,7 @@
 
                     <!-- FLYERS -->
                     <article class="card" data-category="flyers" role="listitem" id="flyers">
-                        <div class="card-img" aria-label="A5 flyers" role="img">&#128196;</div>
+                        <div class="card-img" aria-label="A5 flyers" role="img"><i data-lucide="file-text"></i></div>
                         <div class="card-body">
                             <h3>A5 Flyers (1000 pcs)</h3>
                             <p>Full-colour double-sided A5 flyers on 150gsm silk. Free design check.</p>
@@ -214,7 +216,7 @@
                     </article>
 
                     <article class="card" data-category="flyers" role="listitem">
-                        <div class="card-img" aria-label="Brochure" role="img">&#128209;</div>
+                        <div class="card-img" aria-label="Brochure" role="img"><i data-lucide="file-text"></i></div>
                         <div class="card-body">
                             <h3>Tri-Fold Brochure (500 pcs)</h3>
                             <p>Professional tri-fold brochures on 170gsm silk. Ideal for marketing campaigns.</p>
@@ -229,7 +231,7 @@
                     <!-- PHOTOGRAPHY -->
                     <article class="card" data-category="photography" role="listitem" id="photography">
                         <div class="badge">Popular</div>
-                        <div class="card-img" aria-label="Portrait photography session" role="img">&#128444;</div>
+                        <div class="card-img" aria-label="Portrait photography session" role="img"><i data-lucide="camera"></i></div>
                         <div class="card-body">
                             <h3>Portrait Photo Session</h3>
                             <p>1-hour studio session with professional lighting. 20 edited digital images.</p>
@@ -242,7 +244,7 @@
                     </article>
 
                     <article class="card" data-category="photography" role="listitem">
-                        <div class="card-img" aria-label="Product photography" role="img">&#128247;</div>
+                        <div class="card-img" aria-label="Product photography" role="img"><i data-lucide="instagram"></i></div>
                         <div class="card-body">
                             <h3>Product Photography (10 items)</h3>
                             <p>Studio product shots with white background. Perfect for e-commerce listings.</p>
@@ -256,7 +258,7 @@
 
                     <!-- GIFTS -->
                     <article class="card" data-category="gifts" role="listitem" id="gifts">
-                        <div class="card-img" aria-label="Custom mug" role="img">&#9749;</div>
+                        <div class="card-img" aria-label="Custom mug" role="img"><i data-lucide="cup-soda"></i></div>
                         <div class="card-body">
                             <h3>Custom Photo Mug</h3>
                             <p>11oz ceramic mug with your design or photo. Food-safe ink. Minimum 1 unit.</p>
@@ -270,7 +272,7 @@
 
                     <article class="card" data-category="gifts" role="listitem">
                         <div class="badge badge-gold">New</div>
-                        <div class="card-img" aria-label="Custom tote bag" role="img">&#128717;</div>
+                        <div class="card-img" aria-label="Custom tote bag" role="img"><i data-lucide="shopping-bag"></i></div>
                         <div class="card-body">
                             <h3>Custom Tote Bag</h3>
                             <p>Eco-friendly cotton tote with full-colour screen print. Min 10 units.</p>
@@ -283,7 +285,7 @@
                     </article>
 
                     <article class="card" data-category="gifts" role="listitem">
-                        <div class="card-img" aria-label="Custom phone case" role="img">&#128241;</div>
+                        <div class="card-img" aria-label="Custom phone case" role="img"><i data-lucide="smartphone"></i></div>
                         <div class="card-body">
                             <h3>Custom Phone Case</h3>
                             <p>Hard-shell phone case with your design. Available for all major models.</p>
@@ -312,11 +314,11 @@
                         <p>Design Support</p>
                     </div>
                     <div class="stat-item">
-                        <h3>&#128274;</h3>
+                        <h3><i data-lucide="lock"></i></h3>
                         <p>Secure Checkout</p>
                     </div>
                     <div class="stat-item">
-                        <h3>&#9989;</h3>
+                        <h3><i data-lucide="check-circle"></i></h3>
                         <p>Quality Guarantee</p>
                     </div>
                 </div>
@@ -337,11 +339,11 @@
                         <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
                             aria-label="Facebook">f</a>
                         <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
-                            aria-label="Instagram">&#128247;</a>
+                            aria-label="Instagram"><i data-lucide="instagram"></i></a>
                         <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
                             aria-label="Twitter">&#120143;</a>
                         <a href="https://wa.me/233240000000" target="_blank" rel="noopener noreferrer"
-                            aria-label="WhatsApp">&#128172;</a>
+                            aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
                     </div>
                 </div>
                 <div class="footer-col">
@@ -367,17 +369,17 @@
                 <div class="footer-col">
                     <h4>Contact</h4>
                     <ul>
-                        <li><a href="tel:+233240000000">&#128222; +233 24 000 0000</a></li>
-                        <li><a href="mailto:info@edmilson.com">&#128231; info@edmilson.com</a></li>
-                        <li><a href="#">&#128205; Community 5, Tema, Ghana</a></li>
+                        <li><a href="tel:+233240000000"><i data-lucide="phone"></i> +233 24 000 0000</a></li>
+                        <li><a href="mailto:info@edmilson.com"><i data-lucide="mail"></i> info@edmilson.com</a></li>
+                        <li><a href="#"><i data-lucide="map-pin"></i> Community 5, Tema, Ghana</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2024 Edmilson Graphic &amp; Photography. All rights reserved.</p>
                 <div class="footer-badges" aria-label="Security certifications">
-                    <span>&#128274; SSL Secured</span>
-                    <span>&#9989; PCI DSS Compliant</span>
+                    <span><i data-lucide="lock"></i> SSL Secured</span>
+                    <span><i data-lucide="check-circle"></i> PCI DSS Compliant</span>
                 </div>
             </div>
         </div>
@@ -432,6 +434,7 @@
             document.documentElement.style.fontSize = baseFontSize + 'px';
         }
         function toggleContrast() { document.body.classList.toggle('high-contrast'); }
+            lucide.createIcons();
     </script>
 </body>
 
