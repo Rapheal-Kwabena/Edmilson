@@ -8,391 +8,112 @@
         content="Browse Edmilson Graphic & Photography's full range of custom printing products — T-shirts, business cards, banners, flyers, gifts and photography sessions.">
     <title>Products | Edmilson Graphic &amp; Photography</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="https://unpkg.com/lucide@latest">        lucide.createIcons();
-    </script>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
 </head>
 
 <body>
 
     <a href="#main-content" class="skip-link">Skip to main content</a>
-
-    <div class="a11y-bar" role="toolbar" aria-label="Accessibility controls">
-        <span>Accessibility:</span>
-        <div class="font-size-controls">
-            <button class="font-size-btn" onclick="changeFontSize(-1)" aria-label="Decrease font size">A-</button>
-            <button class="font-size-btn" onclick="changeFontSize(0)" aria-label="Reset font size">A</button>
-            <button class="font-size-btn" onclick="changeFontSize(1)" aria-label="Increase font size">A+</button>
-        </div>
-        <button class="font-size-btn" onclick="toggleContrast()" aria-label="Toggle high contrast">&#9680;
-            Contrast</button>
-    </div>
-
-    <header role="banner">
-        <div class="header-inner">
-            <a href="index.html" class="logo" aria-label="Edmilson Graphic and Photography Home">
-                <img src="media/logo.png" alt="Edmilson Graphic and Photography Logo" class="logo-img">
-            </a>
-            <div class="search-bar" role="search">
-                <input type="search" id="site-search" placeholder="Search products..." aria-label="Search products"
-                    autocomplete="off">
-                <button type="button" onclick="doSiteSearch()" aria-label="Submit search"><i data-lucide="search"></i></button>
-            </div>
-            <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false"
-                aria-controls="main-nav">
-                <span></span><span></span><span></span>
-            </button>
+...
             <nav id="main-nav" role="navigation" aria-label="Main navigation">
                 <a href="index.html">Home</a>
                 <a href="products.html" class="active" aria-current="page">Products</a>
                 <a href="portfolio.html">Portfolio</a>
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
-                <a href="cart.html" class="nav-cta"><i data-lucide="shopping-cart"></i> Cart (3)</a>
+                <a href="cart.html" class="nav-cta"><i data-lucide="shopping-cart"></i> Cart (0)</a>
             </nav>
         </div>
     </header>
 
     <main id="main-content">
-
-        <div class="page-banner" role="banner" aria-label="Products page banner">
-            <div class="container">
-                <nav class="breadcrumb" aria-label="Breadcrumb">
-                    <a href="index.html">Home</a>
-                    <span aria-hidden="true">&#8250;</span>
-                    <span aria-current="page">Products</span>
-                </nav>
-                <h1>Our Products</h1>
-                <p>Premium printing and photography services for every need and budget</p>
-            </div>
-        </div>
-
-        <section class="section" aria-labelledby="products-heading">
-            <div class="container">
-                <h2 class="sr-only" id="products-heading">Product Catalogue</h2>
-
-                <!-- On-page search -->
-                <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:30px;">
-                    <div class="page-search-bar" role="search" aria-label="Search this page" style="margin-bottom:0;">
-                        <span aria-hidden="true"><i data-lucide="search"></i></span>
-                        <input type="text" id="pageSearch" placeholder="Search products on this page..."
-                            aria-label="Search products on this page"
-                            oninput="highlightText(this.value,'all-products')">
-                        <button
-                            onclick="highlightText(document.getElementById('pageSearch').value,'all-products')">Find</button>
-                    </div>
-                </div>
-
-                <!-- Filter tabs -->
-                <div class="filter-tabs" role="tablist" aria-label="Filter products by category">
-                    <button class="filter-btn active" role="tab" aria-selected="true"
-                        onclick="filterProducts('all',this)">All Products</button>
-                    <button class="filter-btn" role="tab" aria-selected="false"
-                        onclick="filterProducts('tshirts',this)">T-Shirts</button>
-                    <button class="filter-btn" role="tab" aria-selected="false"
-                        onclick="filterProducts('cards',this)">Business Cards</button>
-                    <button class="filter-btn" role="tab" aria-selected="false"
-                        onclick="filterProducts('banners',this)">Banners</button>
-                    <button class="filter-btn" role="tab" aria-selected="false"
-                        onclick="filterProducts('flyers',this)">Flyers</button>
-                    <button class="filter-btn" role="tab" aria-selected="false"
-                        onclick="filterProducts('photography',this)">Photography</button>
-                    <button class="filter-btn" role="tab" aria-selected="false"
-                        onclick="filterProducts('gifts',this)">Custom Gifts</button>
-                </div>
-
+...
                 <div class="grid-4" id="all-products" role="list">
-
-                    <!-- T-SHIRTS -->
-                    <article class="card" data-category="tshirts" role="listitem" id="tshirts">
-                        <div class="badge">Best Seller</div>
-                        <img src="media/tshirt.png" alt="Custom T-shirt" class="card-img">
-                        <div class="card-body">
-                            <h3>Premium Custom T-Shirt</h3>
-                            <p>100% cotton, full-colour DTG print. Minimum 1 unit. S–3XL sizes.</p>
-                            <div class="card-price">
-                                <div><span class="price">GH₵ 45.00</span><span class="price-old">GH₵ 60.00</span></div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 14px;font-size:0.8rem;"
-                                    aria-label="Add custom T-shirt to cart">Add</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card" data-category="tshirts" role="listitem">
-                        <div class="card-img" aria-label="Polo shirt" role="img"><i data-lucide="shirt"></i></div>
-                        <div class="card-body">
-                            <h3>Custom Polo Shirt</h3>
-                            <p>Embroidered or printed logo on premium polo. Corporate orders welcome.</p>
-                            <div class="card-price">
-                                <div><span class="price">GH₵ 75.00</span></div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 14px;font-size:0.8rem;"
-                                    aria-label="Add polo shirt to cart">Add</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card" data-category="tshirts" role="listitem">
-                        <div class="badge badge-gold">New</div>
-                        <div class="card-img" aria-label="Custom hoodie" role="img"><i data-lucide="shirt"></i></div>
-                        <div class="card-body">
-                            <h3>Custom Hoodie</h3>
-                            <p>Fleece-lined hoodie with full front or back print. Bulk discounts available.</p>
-                            <div class="card-price">
-                                <div><span class="price">GH₵ 120.00</span></div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 14px;font-size:0.8rem;"
-                                    aria-label="Add custom hoodie to cart">Add</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- BUSINESS CARDS -->
-                    <article class="card" data-category="cards" role="listitem" id="cards">
-                        <div class="badge badge-gold">New</div>
-                        <img src="media/cards.png" alt="Business Cards" class="card-img">
-                        <div class="card-body">
-                            <h3>Matte Business Cards</h3>
-                            <p>Premium matte lamination, 350gsm. Pack of 100.</p>
-                            <div class="card-price">
-                                <div><span class="price">GH₵ 80.00</span></div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 14px;font-size:0.8rem;"
-                                    aria-label="Add matte business cards to cart">Add</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card" data-category="cards" role="listitem">
-                        <div class="card-img" aria-label="Gloss business cards" role="img"><i data-lucide="file-text"></i></div>
-                        <div class="card-body">
-                            <h3>Gloss UV Business Cards</h3>
-                            <p>High-gloss UV coating for a premium, eye-catching finish. Pack of 100.</p>
-                            <div class="card-price">
-                                <div><span class="price">GH₵ 95.00</span></div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 14px;font-size:0.8rem;"
-                                    aria-label="Add gloss business cards to cart">Add</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- BANNERS -->
-                    <article class="card" data-category="banners" role="listitem" id="banners">
-                        <img src="media/banner.png" alt="Roll-up Banner" class="card-img">
-                        <div class="card-body">
-                            <h3>Roll-Up Banner 85x200cm</h3>
-                            <p>Full HD print on premium vinyl with retractable stand included.</p>
-                            <div class="card-price">
-                                <div><span class="price">GH₵ 220.00</span><span class="price-old">GH₵ 280.00</span>
-                                </div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 14px;font-size:0.8rem;"
-                                    aria-label="Add roll-up banner to cart">Add</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card" data-category="banners" role="listitem">
-                        <div class="badge">Popular</div>
-                        <div class="card-img" aria-label="Backdrop banner" role="img">&#127754;</div>
-                        <div class="card-body">
-                            <h3>Event Backdrop 3x2m</h3>
-                            <p>High-res fabric or vinyl backdrop, perfect for events and brand activations.</p>
-                            <div class="card-price">
-                                <div><span class="price">GH₵ 350.00</span></div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 14px;font-size:0.8rem;"
-                                    aria-label="Add event backdrop to cart">Add</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- FLYERS -->
-                    <article class="card" data-category="flyers" role="listitem" id="flyers">
-                        <div class="card-img" aria-label="A5 flyers" role="img"><i data-lucide="file-text"></i></div>
-                        <div class="card-body">
-                            <h3>A5 Flyers (1000 pcs)</h3>
-                            <p>Full-colour double-sided A5 flyers on 150gsm silk. Free design check.</p>
-                            <div class="card-price">
-                                <div><span class="price">GH₵ 150.00</span></div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 14px;font-size:0.8rem;"
-                                    aria-label="Add A5 flyers to cart">Add</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card" data-category="flyers" role="listitem">
-                        <div class="card-img" aria-label="Brochure" role="img"><i data-lucide="file-text"></i></div>
-                        <div class="card-body">
-                            <h3>Tri-Fold Brochure (500 pcs)</h3>
-                            <p>Professional tri-fold brochures on 170gsm silk. Ideal for marketing campaigns.</p>
-                            <div class="card-price">
-                                <div><span class="price">GH₵ 280.00</span></div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 14px;font-size:0.8rem;"
-                                    aria-label="Add tri-fold brochure to cart">Add</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- PHOTOGRAPHY -->
-                    <article class="card" data-category="photography" role="listitem" id="photography">
-                        <div class="badge">Popular</div>
-                        <img src="media/photography.png" alt="Portrait Photography" class="card-img">
-                        <div class="card-body">
-                            <h3>Portrait Photo Session</h3>
-                            <p>1-hour studio session with professional lighting. 20 edited digital images.</p>
-                            <div class="card-price">
-                                <div><span class="price">GH₵ 350.00</span></div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 14px;font-size:0.8rem;"
-                                    aria-label="Book portrait session">Book</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card" data-category="photography" role="listitem">
-                        <div class="card-img" aria-label="Product photography" role="img"><i data-lucide="instagram"></i></div>
-                        <div class="card-body">
-                            <h3>Product Photography (10 items)</h3>
-                            <p>Studio product shots with white background. Perfect for e-commerce listings.</p>
-                            <div class="card-price">
-                                <div><span class="price">GH₵ 500.00</span></div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 14px;font-size:0.8rem;"
-                                    aria-label="Book product photography">Book</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- GIFTS -->
-                    <article class="card" data-category="gifts" role="listitem" id="gifts">
-                        <div class="card-img" aria-label="Custom mug" role="img"><i data-lucide="cup-soda"></i></div>
-                        <div class="card-body">
-                            <h3>Custom Photo Mug</h3>
-                            <p>11oz ceramic mug with your design or photo. Food-safe ink. Minimum 1 unit.</p>
-                            <div class="card-price">
-                                <div><span class="price">GH₵ 35.00</span></div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 14px;font-size:0.8rem;"
-                                    aria-label="Add custom mug to cart">Add</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card" data-category="gifts" role="listitem">
-                        <div class="badge badge-gold">New</div>
-                        <div class="card-img" aria-label="Custom tote bag" role="img"><i data-lucide="shopping-bag"></i></div>
-                        <div class="card-body">
-                            <h3>Custom Tote Bag</h3>
-                            <p>Eco-friendly cotton tote with full-colour screen print. Min 10 units.</p>
-                            <div class="card-price">
-                                <div><span class="price">GH₵ 28.00</span></div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 14px;font-size:0.8rem;"
-                                    aria-label="Add tote bag to cart">Add</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card" data-category="gifts" role="listitem">
-                        <div class="card-img" aria-label="Custom phone case" role="img"><i data-lucide="smartphone"></i></div>
-                        <div class="card-body">
-                            <h3>Custom Phone Case</h3>
-                            <p>Hard-shell phone case with your design. Available for all major models.</p>
-                            <div class="card-price">
-                                <div><span class="price">GH₵ 40.00</span></div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 14px;font-size:0.8rem;"
-                                    aria-label="Add phone case to cart">Add</a>
-                            </div>
-                        </div>
-                    </article>
-
+                    <!-- Products will be loaded here dynamically -->
                 </div>
             </div>
         </section>
 
         <!-- Why choose us strip -->
-        <section class="stats-strip" aria-label="Why choose Edmilson">
-            <div class="container">
-                <div class="stats-grid">
-                    <div class="stat-item">
-                        <h3>24hrs</h3>
-                        <p>Fast Turnaround</p>
-                    </div>
-                    <div class="stat-item">
-                        <h3>Free</h3>
-                        <p>Design Support</p>
-                    </div>
-                    <div class="stat-item">
-                        <h3><i data-lucide="lock"></i></h3>
-                        <p>Secure Checkout</p>
-                    </div>
-                    <div class="stat-item">
-                        <h3><i data-lucide="check-circle"></i></h3>
-                        <p>Quality Guarantee</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer role="contentinfo">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <a href="index.html" class="logo" aria-label="Edmilson Home">
-                        <img src="media/logo.png" alt="Edmilson Graphic and Photography Logo" class="logo-img">
-                    </a>
-                    <p>Ghana's trusted custom print and photography studio since 2012.</p>
-                    <div class="footer-social" aria-label="Social media links">
-                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
-                            aria-label="Facebook">f</a>
-                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
-                            aria-label="Instagram"><i data-lucide="instagram"></i></a>
-                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
-                            aria-label="Twitter">&#120143;</a>
-                        <a href="https://wa.me/233240000000" target="_blank" rel="noopener noreferrer"
-                            aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
-                    </div>
-                </div>
-                <div class="footer-col">
-                    <h4>Products</h4>
-                    <ul>
-                        <li><a href="#tshirts">Custom T-Shirts</a></li>
-                        <li><a href="#cards">Business Cards</a></li>
-                        <li><a href="#banners">Banners</a></li>
-                        <li><a href="#flyers">Flyers</a></li>
-                        <li><a href="#photography">Photography</a></li>
-                        <li><a href="#gifts">Custom Gifts</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Company</h4>
-                    <ul>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="portfolio.html">Portfolio</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Contact</h4>
-                    <ul>
-                        <li><a href="tel:+233240000000"><i data-lucide="phone"></i> +233 24 000 0000</a></li>
-                        <li><a href="mailto:info@edmilson.com"><i data-lucide="mail"></i> info@edmilson.com</a></li>
-                        <li><a href="#"><i data-lucide="map-pin"></i> Community 5, Tema, Ghana</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 Edmilson Graphic &amp; Photography. All rights reserved.</p>
-                <div class="footer-badges" aria-label="Security certifications">
-                    <span><i data-lucide="lock"></i> SSL Secured</span>
-                    <span><i data-lucide="check-circle"></i> PCI DSS Compliant</span>
-                </div>
-            </div>
-        </div>
-    </footer>
-
+...
     <script>
-        const hamburger = document.getElementById('hamburger');
-        const nav = document.getElementById('main-nav');
-        hamburger.addEventListener('click', function () {
-            const isOpen = nav.classList.toggle('open');
-            hamburger.classList.toggle('open', isOpen);
-            hamburger.setAttribute('aria-expanded', isOpen);
+        document.addEventListener('DOMContentLoaded', async () => {
+            await renderFeaturedProducts();
+            renderProducts('all');
+            lucide.createIcons();
         });
+
+        async function renderFeaturedProducts() {
+            const products = await getProducts();
+            const grid = document.getElementById('featured-grid');
+            if (!grid) return;
+            
+            grid.innerHTML = '';
+            // Get first 4 products for featured section
+            const featured = products.slice(0, 4);
+
+            featured.forEach(p => {
+                const card = document.createElement('div');
+                card.className = 'product-card';
+                card.innerHTML = `
+                    <div class="product-img">
+                        ${p.badge ? `<span class="badge">${p.badge}</span>` : ''}
+                        <img src="${API_BASE}/${p.image}" alt="${p.name}" onerror="this.src='${p.image}'">
+                    </div>
+                    <div class="product-info">
+                        <small class="category-tag">${p.category.toUpperCase()}</small>
+                        <h3>${p.name}</h3>
+                        <div class="price">
+                            <span class="current">GH₵ ${p.price.toFixed(2)}</span>
+                            ${p.oldPrice ? `<span class="old">GH₵ ${p.oldPrice.toFixed(2)}</span>` : ''}
+                        </div>
+                        <button onclick="addToCart('${p.id}')" class="btn btn-primary" style="width:100%; margin-top:15px; justify-content:center;">
+                            Add to Cart
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        async function renderProducts(category) {
+            const products = await getProducts();
+            const grid = document.getElementById('all-products');
+            grid.innerHTML = '';
+
+            const filtered = category === 'all' ? products : products.filter(p => p.category === category);
+
+            filtered.forEach(p => {
+                const card = document.createElement('div');
+                card.className = 'product-card';
+                card.innerHTML = `
+                    <div class="product-img">
+                        ${p.badge ? `<span class="badge">${p.badge}</span>` : ''}
+                        <img src="${API_BASE}/${p.image}" alt="${p.name}" onerror="this.src='${p.image}'">
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Wishlist"><i data-lucide="heart"></i></button>
+                            <button class="action-btn" title="Quick View"><i data-lucide="eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <small class="category-tag">${p.category.toUpperCase()}</small>
+                        <h3>${p.name}</h3>
+                        <div class="price">
+                            <span class="current">GH₵ ${p.price.toFixed(2)}</span>
+                            ${p.oldPrice ? `<span class="old">GH₵ ${p.oldPrice.toFixed(2)}</span>` : ''}
+                        </div>
+                        <button onclick="addToCart('${p.id}')" class="btn btn-primary" style="width:100%; margin-top:15px; justify-content:center;">
+                            Add to Cart <i data-lucide="shopping-cart"></i>
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+            lucide.createIcons();
+        }
 
         function filterProducts(category, btn) {
             document.querySelectorAll('.filter-btn').forEach(b => {
@@ -401,14 +122,16 @@
             });
             btn.classList.add('active');
             btn.setAttribute('aria-selected', 'true');
-            document.querySelectorAll('#all-products .card').forEach(card => {
-                if (category === 'all' || card.dataset.category === category) {
-                    card.style.display = '';
-                } else {
-                    card.style.display = 'none';
-                }
-            });
+            renderProducts(category);
         }
+
+        const hamburger = document.getElementById('hamburger');
+        const nav = document.getElementById('main-nav');
+        hamburger.addEventListener('click', function () {
+            const isOpen = nav.classList.toggle('open');
+            hamburger.classList.toggle('open', isOpen);
+            hamburger.setAttribute('aria-expanded', isOpen);
+        });
 
         function highlightText(term, containerId) {
             const container = document.getElementById(containerId);
@@ -434,8 +157,8 @@
             document.documentElement.style.fontSize = baseFontSize + 'px';
         }
         function toggleContrast() { document.body.classList.toggle('high-contrast'); }
-            lucide.createIcons();
     </script>
+
 </body>
 
 </html>

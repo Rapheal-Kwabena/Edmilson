@@ -8,8 +8,10 @@
         content="Edmilson Graphic & Photography - Premium custom printing for T-shirts, business cards, banners, and professional photography services.">
     <title>Edmilson Graphic &amp; Photography | Home</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="https://unpkg.com/lucide@latest">        lucide.createIcons();
-    </script>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
 </head>
 
 <body>
@@ -56,7 +58,7 @@
                 <a href="portfolio.html">Portfolio</a>
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
-                <a href="cart.html" class="nav-cta"><i data-lucide="shopping-cart"></i> Cart (3)</a>
+                <a href="cart.html" class="nav-cta"><i data-lucide="shopping-cart"></i> Cart (0)</a>
             </nav>
         </div>
     </header>
@@ -191,71 +193,8 @@
                         aria-label="Search">Find</button>
                 </div>
 
-                <div class="grid-4" id="products-container" role="list">
-                    <article class="card" role="listitem">
-                        <div class="badge">Best Seller</div>
-                        <img src="media/tshirt.png" alt="Custom T-shirt" class="card-img">
-                        <div class="card-body">
-                            <h3>Premium Custom T-Shirt</h3>
-                            <p>100% cotton, full-colour DTG print. Minimum 1 unit.</p>
-                            <div class="card-price">
-                                <div>
-                                    <span class="price">GH₵ 45.00</span>
-                                    <span class="price-old">GH₵ 60.00</span>
-                                </div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 16px;font-size:0.82rem;"
-                                    aria-label="Add custom T-shirt to cart">Add to Cart</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card" role="listitem">
-                        <div class="badge badge-gold">New</div>
-                        <img src="media/cards.png" alt="Business Cards" class="card-img">
-                        <div class="card-body">
-                            <h3>Matte Business Cards</h3>
-                            <p>Premium matte lamination, 350gsm. Pack of 100.</p>
-                            <div class="card-price">
-                                <div>
-                                    <span class="price">GH₵ 80.00</span>
-                                </div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 16px;font-size:0.82rem;"
-                                    aria-label="Add matte business cards to cart">Add to Cart</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card" role="listitem">
-                        <img src="media/banner.png" alt="Roll-up Banner" class="card-img">
-                        <div class="card-body">
-                            <h3>Roll-Up Banner 85x200cm</h3>
-                            <p>Full HD print on premium vinyl with stand included.</p>
-                            <div class="card-price">
-                                <div>
-                                    <span class="price">GH₵ 220.00</span>
-                                    <span class="price-old">GH₵ 280.00</span>
-                                </div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 16px;font-size:0.82rem;"
-                                    aria-label="Add roll-up banner to cart">Add to Cart</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card" role="listitem">
-                        <div class="badge">Popular</div>
-                        <img src="media/photography.png" alt="Portrait Photography" class="card-img">
-                        <div class="card-body">
-                            <h3>Portrait Photo Session</h3>
-                            <p>1-hour studio session, 20 edited digital images.</p>
-                            <div class="card-price">
-                                <div>
-                                    <span class="price">GH₵ 350.00</span>
-                                </div>
-                                <a href="cart.html" class="btn btn-primary" style="padding:9px 16px;font-size:0.82rem;"
-                                    aria-label="Book portrait photo session">Book Now</a>
-                            </div>
-                        </div>
-                    </article>
+                <div class="grid-4" id="featured-grid" role="list">
+                    <!-- Featured products will be loaded here from API -->
                 </div>
 
                 <div style="text-align:center; margin-top:40px;">
@@ -499,7 +438,7 @@
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; 2024 Edmilson Graphic &amp; Photography. All rights reserved.</p>
+                <p>&copy; 2024 Edmilson Graphic &amp; Photography. All rights reserved. | <a href="admin.html" style="color:inherit; opacity:0.5; font-size:0.8em; text-decoration:none;">Admin</a></p>
                 <div class="footer-badges" aria-label="Security certifications">
                     <span><i data-lucide="lock"></i> SSL Secured</span>
                     <span><i data-lucide="check-circle"></i> PCI DSS Compliant</span>
@@ -554,7 +493,49 @@
         function toggleContrast() {
             document.body.classList.toggle('high-contrast');
         }
+
+        document.addEventListener('DOMContentLoaded', async () => {
+            await renderFeaturedProducts();
             lucide.createIcons();
+        });
+
+        async function renderFeaturedProducts() {
+            try {
+                const products = await getProducts();
+                const grid = document.getElementById('featured-grid');
+                if (!grid) return;
+                
+                grid.innerHTML = '';
+                // Get first 4 products for featured section
+                const featured = products.slice(0, 4);
+                const baseUrl = typeof API_BASE !== 'undefined' ? API_BASE : '';
+
+                featured.forEach(p => {
+                    const card = document.createElement('div');
+                    card.className = 'product-card';
+                    card.innerHTML = `
+                        <div class="product-img">
+                            ${p.badge ? `<span class="badge">${p.badge}</span>` : ''}
+                            <img src="${baseUrl}/${p.image}" alt="${p.name}" onerror="this.src='${p.image}'">
+                        </div>
+                        <div class="product-info">
+                            <small class="category-tag">${p.category.toUpperCase()}</small>
+                            <h3>${p.name}</h3>
+                            <div class="price">
+                                <span class="current">GH₵ ${p.price.toFixed(2)}</span>
+                                ${p.oldPrice ? `<span class="old">GH₵ ${p.oldPrice.toFixed(2)}</span>` : ''}
+                            </div>
+                            <button onclick="addToCart('${p.id}')" class="btn btn-primary" style="width:100%; margin-top:15px; justify-content:center;">
+                                Add to Cart
+                            </button>
+                        </div>
+                    `;
+                    grid.appendChild(card);
+                });
+            } catch (e) {
+                console.error("Error loading featured products:", e);
+            }
+        }
     </script>
 </body>
 

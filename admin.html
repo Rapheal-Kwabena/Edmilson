@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | Edmilson Graphic &amp; Photography</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="js/products.js"></script>
+    <style>
+        .admin-sidebar {
+            width: 260px;
+            background: var(--primary);
+            height: 100vh;
+            position: fixed;
+            left: 0;
+            top: 0;
+            padding: 40px 20px;
+            color: white;
+            z-index: 1001;
+        }
+
+        .admin-main {
+            margin-left: 260px;
+            padding: 40px;
+            min-height: 100vh;
+        }
+
+        .admin-nav-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 16px;
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            cursor: pointer;
+            transition: all var(--transition);
+        }
+
+        .admin-nav-item:hover, .admin-nav-item.active {
+            background: var(--accent);
+            color: white;
+        }
+
+        .admin-card {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 24px;
+            box-shadow: var(--shadow);
+            margin-bottom: 24px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 14px;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background: #f8f8f8;
+            font-weight: 600;
+        }
+
+        .status-badge {
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .status-pending { background: #fff3cd; color: #856404; }
+        .status-completed { background: #d4edda; color: #155724; }
+
+        .price-input {
+            width: 100px;
+            padding: 6px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        #login-overlay {
+            position: fixed;
+            inset: 0;
+            background: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+        }
+
+        .login-box {
+            background: white;
+            padding: 40px;
+            border-radius: var(--border-radius);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body class="admin-body">
+
+    <div id="login-overlay">
+        <div class="login-box">
+            <img src="media/logo.png" alt="Logo" style="height:60px; margin-bottom:20px; background:var(--primary); padding:10px; border-radius:8px;">
+            <h2>Admin Login</h2>
+            <p style="color:var(--gray); margin-bottom:24px;">Please enter your credentials</p>
+            <input type="password" id="admin-pass" placeholder="Password" style="width:100%; padding:12px; margin-bottom:16px; border:1px solid #ddd; border-radius:8px;">
+            <button onclick="checkLogin()" class="btn btn-primary" style="width:100%; justify-content:center;">Login</button>
+        </div>
+    </div>
+
+    <aside class="admin-sidebar">
+        <div style="margin-bottom:40px;">
+            <img src="media/logo.png" alt="Logo" style="height:50px;">
+        </div>
+        <div class="admin-nav-item active" onclick="showTab('orders')"><i data-lucide="shopping-bag"></i> Orders</div>
+        <div class="admin-nav-item" onclick="showTab('products')"><i data-lucide="tag"></i> Prices & Products</div>
+        <div class="admin-nav-item" onclick="showTab('media')"><i data-lucide="image"></i> Media Uploads</div>
+        <div class="admin-nav-item" style="margin-top:auto;" onclick="window.location.href='index.html'"><i data-lucide="home"></i> View Website</div>
+    </aside>
+
+    <main class="admin-main">
+        <header style="display:flex; justify-content:space-between; align-items:center; margin-bottom:40px;">
+            <h1 id="tab-title">Recent Orders</h1>
+            <div style="display:flex; align-items:center; gap:12px;">
+                <span>Admin User</span>
+                <div style="width:40px; height:40px; background:var(--accent); border-radius:50%; display:flex; align-items:center; justify-content:center; color:white; font-weight:bold;">A</div>
+            </div>
+        </header>
+
+        <!-- Orders Tab -->
+        <section id="tab-orders" class="admin-tab">
+            <div class="admin-card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Items</th>
+                            <th>Total</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="orders-list">
+                        <!-- Orders will be loaded here -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Products Tab -->
+        <section id="tab-products" class="admin-tab" style="display:none;">
+            <div class="admin-card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Category</th>
+                            <th>Current Price</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-products-list">
+                        <!-- Products will be loaded here -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Media Tab -->
+        <section id="tab-media" class="admin-tab" style="display:none;">
+            <div class="admin-card">
+                <h2>Upload Pictures</h2>
+                <p>Upload new images to your library or update product images.</p>
+                
+                <div style="margin-top:24px; padding:40px; border:2px dashed #ddd; border-radius:12px; text-align:center;">
+                    <i data-lucide="upload-cloud" style="width:48px; height:48px; color:var(--gray); margin-bottom:16px;"></i>
+                    <p>Drag and drop images here, or click to browse</p>
+                    <input type="file" id="image-upload" style="display:none;" onchange="handleUpload(this)">
+                    <button onclick="document.getElementById('image-upload').click()" class="btn btn-outline" style="color:var(--primary); border-color:var(--primary); margin-top:16px;">Select Files</button>
+                </div>
+
+                <div style="margin-top:40px;">
+                    <h3>Recent Uploads</h3>
+                    <div id="media-gallery" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(150px, 1fr)); gap:16px; margin-top:20px;">
+                        <!-- Media items will appear here -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function checkLogin() {
+            const pass = document.getElementById('admin-pass').value;
+            if (pass === 'admin123') { // Simple demo password
+                document.getElementById('login-overlay').style.display = 'none';
+                localStorage.setItem('admin_logged_in', 'true');
+            } else {
+                alert('Incorrect password');
+            }
+        }
+
+        // Auto login for demo
+        if (localStorage.getItem('admin_logged_in') === 'true') {
+            document.getElementById('login-overlay').style.display = 'none';
+        }
+
+        function showTab(tabId) {
+            document.querySelectorAll('.admin-tab').forEach(t => t.style.display = 'none');
+            document.querySelectorAll('.admin-nav-item').forEach(i => i.classList.remove('active'));
+            
+            document.getElementById('tab-' + tabId).style.display = 'block';
+            event.currentTarget.classList.add('active');
+            
+            const titles = {
+                'orders': 'Recent Orders',
+                'products': 'Manage Prices',
+                'media': 'Media Library'
+            };
+            document.getElementById('tab-title').innerText = titles[tabId];
+
+            if (tabId === 'orders') loadOrders();
+            if (tabId === 'products') loadProducts();
+        }
+
+        async function loadOrders() {
+            const orders = await getOrders();
+            const list = document.getElementById('orders-list');
+            list.innerHTML = '';
+
+            orders.reverse().forEach(o => {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td>${o.id}</td>
+                    <td>${o.customer}</td>
+                    <td>${o.items.map(i => `${i.name} (x${i.quantity})`).join(', ')}</td>
+                    <td>GH₵ ${o.total.toFixed(2)}</td>
+                    <td>${new Date(o.date).toLocaleDateString()}</td>
+                    <td><span class="status-badge status-pending">Pending</span></td>
+                `;
+                list.appendChild(tr);
+            });
+        }
+
+        async function loadProducts() {
+            const products = await getProducts();
+            const list = document.getElementById('admin-products-list');
+            list.innerHTML = '';
+
+            products.forEach(p => {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td>
+                        <div style="display:flex; align-items:center; gap:10px;">
+                            <img src="${API_BASE}/${p.image}" style="width:40px; height:40px; border-radius:4px; object-fit:cover;" onerror="this.src='${p.image}'">
+                            <span>${p.name}</span>
+                        </div>
+                    </td>
+                    <td>${p.category}</td>
+                    <td>GH₵ <input type="number" class="price-input" id="price-${p.id}" value="${p.price.toFixed(2)}"></td>
+                    <td style="display:flex; gap:8px;">
+                        <button onclick="savePrice('${p.id}')" class="btn btn-primary" style="padding:6px 12px; font-size:0.8rem;">Save Price</button>
+                        <button onclick="openImagePicker('${p.id}')" class="btn btn-outline" style="padding:6px 12px; font-size:0.8rem; border-color:var(--primary); color:var(--primary);">Assign Image</button>
+                    </td>
+                `;
+                list.appendChild(tr);
+            });
+        }
+
+        async function savePrice(id) {
+            const newPrice = document.getElementById('price-' + id).value;
+            if (await updateProductPrice(id, newPrice)) {
+                alert('Price updated successfully!');
+                loadProducts();
+            }
+        }
+
+        let currentProductIdForImage = null;
+        function openImagePicker(productId) {
+            currentProductIdForImage = productId;
+            showTab('media');
+            alert('Now select or upload an image to assign it to this product.');
+        }
+
+        async function handleUpload(input) {
+            if (input.files && input.files[0]) {
+                const file = input.files[0];
+                const uploadedUrl = await uploadImage(file);
+                
+                if (uploadedUrl) {
+                    const gallery = document.getElementById('media-gallery');
+                    const div = document.createElement('div');
+                    div.className = 'media-item';
+                    div.innerHTML = `
+                        <img src="${API_BASE}/${uploadedUrl}" style="width:100%; height:120px; object-fit:cover; border-radius:8px; border:1px solid #ddd; cursor:pointer;" onclick="assignToProduct('${uploadedUrl}')">
+                        <p style="font-size:0.7rem; color:var(--gray); margin-top:4px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${file.name}</p>
+                    `;
+                    gallery.prepend(div);
+                    
+                    if (currentProductIdForImage) {
+                        assignToProduct(uploadedUrl);
+                    } else {
+                        alert('Image uploaded! Click on the image to assign it to a product if needed.');
+                    }
+                }
+            }
+        }
+
+        async function assignToProduct(imageUrl) {
+            if (!currentProductIdForImage) {
+                const products = await getProducts();
+                const productNames = products.map((p, i) => `${i + 1}. ${p.name}`).join('\n');
+                const choice = prompt(`Assign this image to which product? (Enter number)\n\n${productNames}`);
+                if (choice && products[choice - 1]) {
+                    currentProductIdForImage = products[choice - 1].id;
+                } else {
+                    return;
+                }
+            }
+
+            if (await updateProductImage(currentProductIdForImage, imageUrl)) {
+                alert(`Image successfully assigned to product!`);
+                currentProductIdForImage = null;
+                showTab('products');
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            loadOrders();
+            lucide.createIcons();
+        });
+    </script>
+</body>
+
+</html>

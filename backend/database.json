@@ -1,0 +1,125 @@
+{
+    "products": [
+        {
+            "id": "tshirt-premium",
+            "category": "tshirts",
+            "name": "Premium Custom T-Shirt",
+            "description": "100% cotton, full-colour DTG print. Minimum 1 unit. S–3XL sizes.",
+            "price": 45.0,
+            "oldPrice": 60.0,
+            "image": "media/tshirt.png",
+            "badge": "Best Seller"
+        },
+        {
+            "id": "polo-custom",
+            "category": "tshirts",
+            "name": "Custom Polo Shirt",
+            "description": "Embroidered or printed logo on premium polo. Corporate orders welcome.",
+            "price": 75.0,
+            "image": "media/shirt.png"
+        },
+        {
+            "id": "hoodie-custom",
+            "category": "tshirts",
+            "name": "Custom Hoodie",
+            "description": "Fleece-lined hoodie with full front or back print. Bulk discounts available.",
+            "price": 120.0,
+            "image": "media/shirt.png",
+            "badge": "New"
+        },
+        {
+            "id": "cards-matte",
+            "category": "cards",
+            "name": "Matte Business Cards",
+            "description": "Premium matte lamination, 350gsm. Pack of 100.",
+            "price": 80.0,
+            "image": "media/cards.png",
+            "badge": "New"
+        },
+        {
+            "id": "cards-gloss",
+            "category": "cards",
+            "name": "Gloss UV Business Cards",
+            "description": "High-gloss UV coating for a premium, eye-catching finish. Pack of 100.",
+            "price": 95.0,
+            "image": "media/file-text.png"
+        },
+        {
+            "id": "banner-rollup",
+            "category": "banners",
+            "name": "Roll-Up Banner 85x200cm",
+            "description": "Full HD print on premium vinyl with retractable stand included.",
+            "price": 220.0,
+            "oldPrice": 280.0,
+            "image": "media/banner.png"
+        },
+        {
+            "id": "banner-backdrop",
+            "category": "banners",
+            "name": "Event Backdrop 3x2m",
+            "description": "High-res fabric or vinyl backdrop, perfect for events and brand activations.",
+            "price": 350.0,
+            "image": "media/waves.png",
+            "badge": "Popular"
+        },
+        {
+            "id": "flyers-a5",
+            "category": "flyers",
+            "name": "A5 Flyers (1000 pcs)",
+            "description": "Full-colour double-sided A5 flyers on 150gsm silk. Free design check.",
+            "price": 150.0,
+            "image": "media/file-text.png"
+        },
+        {
+            "id": "brochure-trifold",
+            "category": "flyers",
+            "name": "Tri-Fold Brochure (500 pcs)",
+            "description": "Professional tri-fold brochures on 170gsm silk. Ideal for marketing campaigns.",
+            "price": 280.0,
+            "image": "media/file-text.png"
+        },
+        {
+            "id": "portrait-session",
+            "category": "photography",
+            "name": "Portrait Photo Session",
+            "description": "1-hour studio session with professional lighting. 20 edited digital images.",
+            "price": 350.0,
+            "image": "media/photography.png",
+            "badge": "Popular"
+        },
+        {
+            "id": "product-photo",
+            "category": "photography",
+            "name": "Product Photography (10 items)",
+            "description": "Studio product shots with white background. Perfect for e-commerce listings.",
+            "price": 500.0,
+            "image": "media/instagram.png"
+        },
+        {
+            "id": "mug-custom",
+            "category": "gifts",
+            "name": "Custom Photo Mug",
+            "description": "11oz ceramic mug with your design or photo. Food-safe ink. Minimum 1 unit.",
+            "price": 35.0,
+            "image": "media/cup-soda.png"
+        },
+        {
+            "id": "tote-bag",
+            "category": "gifts",
+            "name": "Custom Tote Bag",
+            "description": "Eco-friendly cotton tote with full-colour screen print. Min 10 units.",
+            "price": 28.0,
+            "image": "media/shopping-bag.png",
+            "badge": "New"
+        },
+        {
+            "id": "phone-case",
+            "category": "gifts",
+            "name": "Custom Phone Case",
+            "description": "Hard-shell phone case with your design. Available for all major models.",
+            "price": 40.0,
+            "image": "media/smartphone.png"
+        }
+    ],
+    "orders": []
+}
